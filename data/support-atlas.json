@@ -1,0 +1,127 @@
+{
+  "sourceFile": "30201_50150_LT_HE-ADD-DW-09-001 PIPING SUPPORT STD. DWG.pdf",
+  "sourceSha256": "c77edf5884b50c32597ce6e612dffd86400182f1f513ea8e46827eb0de57c74b",
+  "pageNumbering": "one-based PDF page order",
+  "views": [
+    {
+      "sourcePage": 21,
+      "label": {
+        "zh": "第21页",
+        "en": "Page 21"
+      },
+      "drawingRef": "支架图集第21页 / Support atlas page 21",
+      "url": "/support-atlas/page-21.webp?v=hairline-2",
+      "pdfUrl": "/support-atlas/page-21.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 84,
+      "label": {
+        "zh": "第84页",
+        "en": "Page 84"
+      },
+      "drawingRef": "支架图集第84页 / Support atlas page 84",
+      "url": "/support-atlas/page-84.webp",
+      "pdfUrl": "/support-atlas/page-84.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 100,
+      "label": {
+        "zh": "第100页",
+        "en": "Page 100"
+      },
+      "drawingRef": "支架图集第100页 / Support atlas page 100",
+      "url": "/support-atlas/page-100.webp",
+      "pdfUrl": "/support-atlas/page-100.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 106,
+      "label": {
+        "zh": "第106页",
+        "en": "Page 106"
+      },
+      "drawingRef": "支架图集第106页 / Support atlas page 106",
+      "url": "/support-atlas/page-106.webp",
+      "pdfUrl": "/support-atlas/page-106.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 107,
+      "label": {
+        "zh": "第107页",
+        "en": "Page 107"
+      },
+      "drawingRef": "支架图集第107页 / Support atlas page 107",
+      "url": "/support-atlas/page-107.webp",
+      "pdfUrl": "/support-atlas/page-107.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 111,
+      "label": {
+        "zh": "第111页",
+        "en": "Page 111"
+      },
+      "drawingRef": "支架图集第111页 / Support atlas page 111",
+      "url": "/support-atlas/page-111.webp",
+      "pdfUrl": "/support-atlas/page-111.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 112,
+      "label": {
+        "zh": "第112页",
+        "en": "Page 112"
+      },
+      "drawingRef": "支架图集第112页 / Support atlas page 112",
+      "url": "/support-atlas/page-112.webp",
+      "pdfUrl": "/support-atlas/page-112.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 113,
+      "label": {
+        "zh": "第113页",
+        "en": "Page 113"
+      },
+      "drawingRef": "支架图集第113页 / Support atlas page 113",
+      "url": "/support-atlas/page-113.webp",
+      "pdfUrl": "/support-atlas/page-113.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 116,
+      "label": {
+        "zh": "第116页",
+        "en": "Page 116"
+      },
+      "drawingRef": "支架图集第116页 / Support atlas page 116",
+      "url": "/support-atlas/page-116.webp",
+      "pdfUrl": "/support-atlas/page-116.pdf",
+      "width": 2978,
+      "height": 2105
+    },
+    {
+      "sourcePage": 135,
+      "label": {
+        "zh": "第135页",
+        "en": "Page 135"
+      },
+      "drawingRef": "支架图集第135页 / Support atlas page 135",
+      "url": "/support-atlas/page-135.webp",
+      "pdfUrl": "/support-atlas/page-135.pdf",
+      "width": 2978,
+      "height": 2105
+    }
+  ]
+}

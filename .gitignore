@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/runtime/
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+# Oversized source PDF; the selected pages in public/hatched-iso-atlas are included.
+/docs/ISO-2.pdf

@@ -1,0 +1,139 @@
+{
+  "sourceDirectory": "docs/PID",
+  "views": [
+    {
+      "drawingNumber": "DW12",
+      "label": {
+        "zh": "DW12",
+        "en": "DW12"
+      },
+      "drawingRef": "PID图号 DW12 / P&ID drawing DW12",
+      "url": "/pid-atlas/DW12-07d6ccbe15.webp",
+      "pdfUrl": "/pid-atlas/DW12-450afd3794.pdf",
+      "width": 4000,
+      "height": 2826
+    },
+    {
+      "drawingNumber": "DW18",
+      "label": {
+        "zh": "DW18",
+        "en": "DW18"
+      },
+      "drawingRef": "PID图号 DW18 / P&ID drawing DW18",
+      "url": "/pid-atlas/DW18-2d91fc4194.webp",
+      "pdfUrl": "/pid-atlas/DW18-f985967e9b.pdf",
+      "width": 4000,
+      "height": 2826
+    },
+    {
+      "drawingNumber": "DW30",
+      "label": {
+        "zh": "DW30",
+        "en": "DW30"
+      },
+      "drawingRef": "PID图号 DW30 / P&ID drawing DW30",
+      "url": "/pid-atlas/DW30-b232d69239.webp",
+      "pdfUrl": "/pid-atlas/DW30-20f5543a71.pdf",
+      "width": 4000,
+      "height": 2826
+    },
+    {
+      "drawingNumber": "T22045-22-PS07-19",
+      "label": {
+        "zh": "T22045-22-PS07-19",
+        "en": "T22045-22-PS07-19"
+      },
+      "drawingRef": "PID图号 T22045-22-PS07-19 / P&ID drawing T22045-22-PS07-19",
+      "url": "/pid-atlas/T22045-22-PS07-19-db4a165ac6.webp",
+      "pdfUrl": "/pid-atlas/T22045-22-PS07-19-611f39b6a4.pdf",
+      "width": 4000,
+      "height": 2860
+    },
+    {
+      "drawingNumber": "T22045-22-PS07-27",
+      "label": {
+        "zh": "T22045-22-PS07-27",
+        "en": "T22045-22-PS07-27"
+      },
+      "drawingRef": "PID图号 T22045-22-PS07-27 / P&ID drawing T22045-22-PS07-27",
+      "url": "/pid-atlas/T22045-22-PS07-27-9af84de844.webp",
+      "pdfUrl": "/pid-atlas/T22045-22-PS07-27-16bce30d4d.pdf",
+      "width": 4000,
+      "height": 2860
+    },
+    {
+      "drawingNumber": "T22045-22-PS07-48",
+      "label": {
+        "zh": "T22045-22-PS07-48",
+        "en": "T22045-22-PS07-48"
+      },
+      "drawingRef": "PID图号 T22045-22-PS07-48 / P&ID drawing T22045-22-PS07-48",
+      "url": "/pid-atlas/T22045-22-PS07-48-0396650990.webp",
+      "pdfUrl": "/pid-atlas/T22045-22-PS07-48-565d22426c.pdf",
+      "width": 4000,
+      "height": 2860
+    }
+  ],
+  "audit": [
+    {
+      "drawingNumber": "DW12",
+      "sourceFile": "DW12  PID 模型.pdf",
+      "sourceSha256": "846dbc7d1cf1be86198fda004f08fde66e15f65a0280409a98d9f10e7ef64234",
+      "imageSha256": "07d6ccbe151eb2539cb443f5b802b2ee21ec88090214b62bb955526da852028c",
+      "pdfSha256": "450afd379457911a72fb559faa260b6f5675715be6313f7798401384989187b1",
+      "originalRotation": 0,
+      "rotationAdjustment": 270,
+      "displayRotation": 270
+    },
+    {
+      "drawingNumber": "DW18",
+      "sourceFile": "DW18  PID 模型.pdf",
+      "sourceSha256": "c6fd0b313fe7db615b42464e5fc73571e87a94d3970bc134c71fe052c963af9f",
+      "imageSha256": "2d91fc419419149b79d1b04ec176baff82c80dc90aee42b5bd2efa15aa78a49d",
+      "pdfSha256": "f985967e9b8df1f78eaca7896c5f4031626feb55c4b60f25075221c8be0f045d",
+      "originalRotation": 270,
+      "rotationAdjustment": 0,
+      "displayRotation": 270
+    },
+    {
+      "drawingNumber": "DW30",
+      "sourceFile": "DW30   PID 模型.pdf",
+      "sourceSha256": "b3a28809d245fdaa133226fc85eff618a8b9b73a6e552dcb5a026770d9e92724",
+      "imageSha256": "b232d69239351dc6722f5540cc2075096ab51090734da3a061fac76dda704502",
+      "pdfSha256": "20f5543a7108f373e19348ac4da2d4f189c6e68bda76f45a582a47ad58e48736",
+      "originalRotation": 0,
+      "rotationAdjustment": 270,
+      "displayRotation": 270
+    },
+    {
+      "drawingNumber": "T22045-22-PS07-19",
+      "sourceFile": "T22045-22-PS07-19.pdf",
+      "sourceSha256": "b3cb4080b27da27538d980e04f31ad6e9100313f6ea397bdee80c549006f554e",
+      "imageSha256": "db4a165ac68bb40e947c01c6eea1ec112a8871c0c28ea2251491afdc1265875a",
+      "pdfSha256": "611f39b6a4aca963d9c9b5470485bbfca751a7942cdc471c267a53566f4189b6",
+      "originalRotation": 0,
+      "rotationAdjustment": 0,
+      "displayRotation": 0
+    },
+    {
+      "drawingNumber": "T22045-22-PS07-27",
+      "sourceFile": "T22045-22-PS07-27.pdf",
+      "sourceSha256": "231b3f7e7523c60cbea41601b0fe416999d5bd3532d72e4a7c2e6d4ac31047cd",
+      "imageSha256": "9af84de844ba103fb3cf93c93d33fa21f20a4c4d0d8a95f6c0db89155f6e5a25",
+      "pdfSha256": "16bce30d4d3d7bcd451ab1da199943b7ca85bfa2d80c45651700bd5159d95467",
+      "originalRotation": 0,
+      "rotationAdjustment": 0,
+      "displayRotation": 0
+    },
+    {
+      "drawingNumber": "T22045-22-PS07-48",
+      "sourceFile": "T22045-22-PS07-48.pdf",
+      "sourceSha256": "eddec499aae9435e8c24208a287779dd332a538dc3cf573a7c7c2437740fa99b",
+      "imageSha256": "0396650990fb4c06bb3379348200f122ffcf62d8ee24f449aa364ad2ab735440",
+      "pdfSha256": "565d22426c84faa08f632371dd1a2d759c9ab1b6532b79da30de6d4d0262af6e",
+      "originalRotation": 0,
+      "rotationAdjustment": 0,
+      "displayRotation": 0
+    }
+  ]
+}

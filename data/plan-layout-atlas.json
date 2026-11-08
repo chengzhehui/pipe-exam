@@ -1,0 +1,157 @@
+{
+  "sourceFile": "平面布置图.doc",
+  "sourceSha256": "1bb0235ef08b3f49fd3cb63b6f08141770bcf0f305fea61e00bca7eec893605a",
+  "numbering": "Word body inline-picture order, not Word page numbers or ZIP member order",
+  "documentXmlSha256": "92516c8538db4b11dbc965210eb30c1ebc246aa809fd5e9eb1ec3caff0c0ec8f",
+  "views": [
+    {
+      "figureNumber": 1,
+      "label": {
+        "zh": "图1",
+        "en": "Figure 1"
+      },
+      "drawingRef": "平面布置图图1 / Plan layout figure 1",
+      "url": "/plan-layout-atlas/figure-1-52f104579c.webp",
+      "width": 1692,
+      "height": 804
+    },
+    {
+      "figureNumber": 2,
+      "label": {
+        "zh": "图2",
+        "en": "Figure 2"
+      },
+      "drawingRef": "平面布置图图2 / Plan layout figure 2",
+      "url": "/plan-layout-atlas/figure-2-5e67483df4.webp",
+      "width": 1488,
+      "height": 819
+    },
+    {
+      "figureNumber": 3,
+      "label": {
+        "zh": "图3",
+        "en": "Figure 3"
+      },
+      "drawingRef": "平面布置图图3 / Plan layout figure 3",
+      "url": "/plan-layout-atlas/figure-3-fd34292b7e.webp",
+      "width": 1740,
+      "height": 825
+    },
+    {
+      "figureNumber": 4,
+      "label": {
+        "zh": "图4",
+        "en": "Figure 4"
+      },
+      "drawingRef": "平面布置图图4 / Plan layout figure 4",
+      "url": "/plan-layout-atlas/figure-4-14e4acc3c8.webp",
+      "width": 1662,
+      "height": 831
+    },
+    {
+      "figureNumber": 5,
+      "label": {
+        "zh": "图5",
+        "en": "Figure 5"
+      },
+      "drawingRef": "平面布置图图5 / Plan layout figure 5",
+      "url": "/plan-layout-atlas/figure-5-7179a5c5de.webp",
+      "width": 1701,
+      "height": 822
+    },
+    {
+      "figureNumber": 6,
+      "label": {
+        "zh": "图6",
+        "en": "Figure 6"
+      },
+      "drawingRef": "平面布置图图6 / Plan layout figure 6",
+      "url": "/plan-layout-atlas/figure-6-75b7327da4.webp",
+      "width": 1539,
+      "height": 776
+    },
+    {
+      "figureNumber": 7,
+      "label": {
+        "zh": "图7",
+        "en": "Figure 7"
+      },
+      "drawingRef": "平面布置图图7 / Plan layout figure 7",
+      "url": "/plan-layout-atlas/figure-7-17ad3205d6.webp",
+      "width": 1722,
+      "height": 765
+    }
+  ],
+  "audit": [
+    {
+      "figureNumber": 1,
+      "documentPictureIndex": 1,
+      "wordRangeStart": null,
+      "relationshipId": "rId6",
+      "sourceImagePart": "word/media/image1.png",
+      "sourceImageSha256": "f44dc288037d636c07665df63f689d7bce36b39d03305092c9a3907c10a4a11b",
+      "sourcePixelSha256": "f3d1240ff09d4883b194763408f92423c58aa60e9ec6c37f624f7ddecb7bc596",
+      "imageSha256": "52f104579c230ca39dd065d494e8435944d45cfb27fa63dacc65f837cd1ee65c"
+    },
+    {
+      "figureNumber": 2,
+      "documentPictureIndex": 2,
+      "wordRangeStart": null,
+      "relationshipId": "rId7",
+      "sourceImagePart": "word/media/image2.png",
+      "sourceImageSha256": "55ae0067d3da4c78f77df0f7f74e0bbf1803d0ccfe7e215e7f77598d5163178b",
+      "sourcePixelSha256": "72eeb0e93e1099f2873f06b083072ab95d60fbba92652612acaf2129dded34a4",
+      "imageSha256": "5e67483df480dc413481ca244b18c9093cba9f0a169d13c5ed5f91daf92dad49"
+    },
+    {
+      "figureNumber": 3,
+      "documentPictureIndex": 3,
+      "wordRangeStart": null,
+      "relationshipId": "rId8",
+      "sourceImagePart": "word/media/image3.png",
+      "sourceImageSha256": "f248446ed1913266f2adf8f69473a3e2ac3a8ba6927a1bcdc034b58040d25a74",
+      "sourcePixelSha256": "c942c4559af17e884d2fa95c934015d2e93c72e59ac1430ac1bab0bbecc15ec2",
+      "imageSha256": "fd34292b7ebe76d5a32032a1856a82f8883d1f51cfe57dd20fc1f91f9a830f9b"
+    },
+    {
+      "figureNumber": 4,
+      "documentPictureIndex": 4,
+      "wordRangeStart": null,
+      "relationshipId": "rId9",
+      "sourceImagePart": "word/media/image4.png",
+      "sourceImageSha256": "ef3d53c38ac3044f452ff3ba6e8e49e81a40aaae9a7c38433f0c363d5c5aab69",
+      "sourcePixelSha256": "545450730c9779cb14323720a251752ef89bd8c4d5f3728547f3bb4fae4d30b2",
+      "imageSha256": "14e4acc3c803ee4a0b030f466a236fcdb6ded85da8224c891b5541538e62e940"
+    },
+    {
+      "figureNumber": 5,
+      "documentPictureIndex": 5,
+      "wordRangeStart": null,
+      "relationshipId": "rId10",
+      "sourceImagePart": "word/media/image5.png",
+      "sourceImageSha256": "7547d83e222737808bb51a9afe106200729ac0534a87a1b5a8f7d3c0aa6e6434",
+      "sourcePixelSha256": "164499f6fa6befced79c527eb37beb05bd589f15c205e44c9705fab1b0dc5a46",
+      "imageSha256": "7179a5c5dee750cc3076c27bb070a22d16c7e3dead48c56e141b872444189b3f"
+    },
+    {
+      "figureNumber": 6,
+      "documentPictureIndex": 6,
+      "wordRangeStart": null,
+      "relationshipId": "rId11",
+      "sourceImagePart": "word/media/image6.png",
+      "sourceImageSha256": "3a736a2e72ab385ef4daa240249222059f33c182688ebebcd6a043aa4c8fd7eb",
+      "sourcePixelSha256": "6e8889bf74727e9b13bd595c4dd8a7a32d90a0b5a99815d02df3dd6fae415000",
+      "imageSha256": "75b7327da4c889445b217109a90d446a92e25770158d4535b965735f7cbe1baa"
+    },
+    {
+      "figureNumber": 7,
+      "documentPictureIndex": 7,
+      "wordRangeStart": null,
+      "relationshipId": "rId12",
+      "sourceImagePart": "word/media/image7.png",
+      "sourceImageSha256": "041c9df0b97784a579bade8f0076275162fac934abc1cc9c3b1edc4d40fe9905",
+      "sourcePixelSha256": "c54c6a2593f91afbb932c63db7fdb12975afd142cc6a1fa5e80abe105c0422e0",
+      "imageSha256": "17ad3205d6f402fb9a06e3c941d0ebbc5f9ba7a4dcabfbe9acfbedfbbcfa3369"
+    }
+  ]
+}

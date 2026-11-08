@@ -1,0 +1,34 @@
+{
+  "name": "pipe-exam",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --host 0.0.0.0",
+    "dev:api": "node scripts/start-api.mjs",
+    "build": "vite build",
+    "start": "node scripts/start-api.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build:scenario-bank": "node scripts/run-python.mjs tools/prepare_scenario_bank.py",
+    "assets:support": "node scripts/run-python.mjs tools/prepare_support_atlas.py",
+    "assets:materials": "node scripts/run-python.mjs tools/prepare_iso_material_atlas.py",
+    "assets:layouts": "node scripts/run-python.mjs tools/prepare_plan_layout_atlas.py",
+    "assets:pid": "node scripts/run-python.mjs tools/prepare_pid_atlas.py",
+    "assets:isometrics": "node scripts/run-python.mjs tools/prepare_hatched_iso_atlas.py",
+    "assets:check": "node scripts/clean-unused-assets.mjs",
+    "assets:models": "node scripts/run-python.mjs tools/prepare_model_screenshot_atlas.py"
+  },
+  "dependencies": {
+    "3d-tiles-renderer": "^0.4.24",
+    "three": "^0.183.2",
+    "vue": "^3.5.30"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.5",
+    "vite": "^8.0.1"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

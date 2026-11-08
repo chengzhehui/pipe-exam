@@ -1,0 +1,238 @@
+{
+  "sourceFile": "ISO-2.pdf",
+  "sourcePageCount": 996,
+  "sourceSha256": "23395eb67dc51b625ff0b766e62499e1b44c53892c4689ad312e0cefb9a4016e",
+  "pageNumbering": "one-based original PDF page order",
+  "views": [
+    {
+      "sourcePage": 6,
+      "label": {
+        "zh": "第6页",
+        "en": "Page 6"
+      },
+      "drawingRef": "ISO-2.pdf第6页 / ISO-2.pdf page 6",
+      "url": "/hatched-iso-atlas/page-6-fb0df60386.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-6-7215ce64e2.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 14,
+      "label": {
+        "zh": "第14页",
+        "en": "Page 14"
+      },
+      "drawingRef": "ISO-2.pdf第14页 / ISO-2.pdf page 14",
+      "url": "/hatched-iso-atlas/page-14-3af54bf393.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-14-7165f8f00f.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 16,
+      "label": {
+        "zh": "第16页",
+        "en": "Page 16"
+      },
+      "drawingRef": "ISO-2.pdf第16页 / ISO-2.pdf page 16",
+      "url": "/hatched-iso-atlas/page-16-a9c29336dd.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-16-5f2b003258.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 19,
+      "label": {
+        "zh": "第19页",
+        "en": "Page 19"
+      },
+      "drawingRef": "ISO-2.pdf第19页 / ISO-2.pdf page 19",
+      "url": "/hatched-iso-atlas/page-19-d67de3ab6a.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-19-9ab15f512b.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 27,
+      "label": {
+        "zh": "第27页",
+        "en": "Page 27"
+      },
+      "drawingRef": "ISO-2.pdf第27页 / ISO-2.pdf page 27",
+      "url": "/hatched-iso-atlas/page-27-9a6c57afa4.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-27-2c2aab6e89.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 53,
+      "label": {
+        "zh": "第53页",
+        "en": "Page 53"
+      },
+      "drawingRef": "ISO-2.pdf第53页 / ISO-2.pdf page 53",
+      "url": "/hatched-iso-atlas/page-53-04f48a8c07.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-53-84e172ea01.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 81,
+      "label": {
+        "zh": "第81页",
+        "en": "Page 81"
+      },
+      "drawingRef": "ISO-2.pdf第81页 / ISO-2.pdf page 81",
+      "url": "/hatched-iso-atlas/page-81-61885ade92.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-81-8be74276d1.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 95,
+      "label": {
+        "zh": "第95页",
+        "en": "Page 95"
+      },
+      "drawingRef": "ISO-2.pdf第95页 / ISO-2.pdf page 95",
+      "url": "/hatched-iso-atlas/page-95-29bfe7e97c.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-95-60ea4dba75.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 180,
+      "label": {
+        "zh": "第180页",
+        "en": "Page 180"
+      },
+      "drawingRef": "ISO-2.pdf第180页 / ISO-2.pdf page 180",
+      "url": "/hatched-iso-atlas/page-180-7a3bc7d763.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-180-7b6041d75a.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 293,
+      "label": {
+        "zh": "第293页",
+        "en": "Page 293"
+      },
+      "drawingRef": "ISO-2.pdf第293页 / ISO-2.pdf page 293",
+      "url": "/hatched-iso-atlas/page-293-3d2f726c1e.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-293-ddded6b6d9.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 344,
+      "label": {
+        "zh": "第344页",
+        "en": "Page 344"
+      },
+      "drawingRef": "ISO-2.pdf第344页 / ISO-2.pdf page 344",
+      "url": "/hatched-iso-atlas/page-344-7a6d3b12f2.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-344-16664180f4.pdf",
+      "width": 3600,
+      "height": 2545
+    },
+    {
+      "sourcePage": 491,
+      "label": {
+        "zh": "第491页",
+        "en": "Page 491"
+      },
+      "drawingRef": "ISO-2.pdf第491页 / ISO-2.pdf page 491",
+      "url": "/hatched-iso-atlas/page-491-92d6b4efb9.webp",
+      "pdfUrl": "/hatched-iso-atlas/page-491-c34ffbc19b.pdf",
+      "width": 3600,
+      "height": 2545
+    }
+  ],
+  "audit": [
+    {
+      "sourcePage": 6,
+      "sourceRenderSha256": "bdbb483534c50b0a1926762e4e126814cf25a2b9482187b97858168eec1aadb0",
+      "sourceContentsSha256": "e6e4bef6d85bf384c0db1ff035eb6fa8de4330e92e2b556780ef44cb48f91dd4",
+      "imageSha256": "fb0df60386cbf098c9be1e26f2d1cdf98f5156b58bcace488a10f512ffa52c7e",
+      "pdfSha256": "7215ce64e20d7b6156ac2800d4719030bfd453da199a6d509b5bd0184465815e"
+    },
+    {
+      "sourcePage": 14,
+      "sourceRenderSha256": "2c7fd24634dd0275e30dcdd772089078fb7d9300a53ca5fe3a7dec8df2fc9efb",
+      "sourceContentsSha256": "e7d7162a80b538b4bdd85b045cc34d36ed272766789db1c42305b87f2921a8f4",
+      "imageSha256": "3af54bf39365ad0e5355e4b757919b3321ba242a60a7a9ff4eace1ff65e9a876",
+      "pdfSha256": "7165f8f00f6b9483c4d76e91b86d676f963322107f7dbe6aa64872bedc436bd9"
+    },
+    {
+      "sourcePage": 16,
+      "sourceRenderSha256": "e63249e42bcf234b7955f1e1d0ea5d7887045c4f3f084969752970a93f00d991",
+      "sourceContentsSha256": "422bca6cb2bf6163fc72f9fc5f930e549ec93b30b09a98b213f34ee96bb3fa6e",
+      "imageSha256": "a9c29336dda724b8247ea428f444ade2ea550cdfd8769db2509d9cb680dfd73d",
+      "pdfSha256": "5f2b0032586d9bda7decc3295737c6a186ac7d09553372f6614ccc13bc2394e1"
+    },
+    {
+      "sourcePage": 19,
+      "sourceRenderSha256": "21f9bc3c4c3df4a62999118aa853b56e445335a6f9aa897e035878e908e6664d",
+      "sourceContentsSha256": "0ab74e410225646252c1d18d2dc98a9423b95348e6c0e41bc500d2e5168aa4c5",
+      "imageSha256": "d67de3ab6a95811d8d768e0ea4d9028231223fbb3eedc9b3ffe73d91557a1614",
+      "pdfSha256": "9ab15f512b85a012845b2f0f12e49b50c40cd8fffde22c8a26a978d912360711"
+    },
+    {
+      "sourcePage": 27,
+      "sourceRenderSha256": "6716aa01f1eb399ca1504c6278eb2d82e4ea0581afa03dd0e24bcf6858674325",
+      "sourceContentsSha256": "bfd1208a49cd36e99d83ef3007f830b6a1418ac61201a33cc26afabf90c5baf4",
+      "imageSha256": "9a6c57afa4ec4eddae3d558f218aa2b40c81eb5b9293beb38e7aa4c1d6308e96",
+      "pdfSha256": "2c2aab6e897a9e8c4ed56aa7f1eb635dda15f70dd30dbba00b2ecb473574cc41"
+    },
+    {
+      "sourcePage": 53,
+      "sourceRenderSha256": "ed7d2abf95222ad8b1d26437fbe6855f3a179d7e233e52bf35789513979e927f",
+      "sourceContentsSha256": "33a1cf62e9d358c6fdba3bbc3463f42282c4d1e0a430ce8ced3b1a992e1c3df8",
+      "imageSha256": "04f48a8c076a89028e93b7cf0d4de5c0d3f598dc6cc1010aa55212577c5fb674",
+      "pdfSha256": "84e172ea0192480615427e027b89ea11a110e76064edc5a8a7d0d956ea720f2b"
+    },
+    {
+      "sourcePage": 81,
+      "sourceRenderSha256": "137921d24fc52ac16ed6ba30659619e1de27f1472e24252d2abad2413e20177e",
+      "sourceContentsSha256": "b06fe08b45c80fb023b354307677fa69b4b9d05df4a128dc122cbe5f7431ddc9",
+      "imageSha256": "61885ade9263c4b7cc47b5c6a4b427ca4513b9b534e895ef1e27c1d99780ffd2",
+      "pdfSha256": "8be74276d1e16fedef3bfbe54bb0dcb9d49ac70941b45330e9dd91b9cc2b2a07"
+    },
+    {
+      "sourcePage": 95,
+      "sourceRenderSha256": "e7a85d0658b9a7da4a8bf41753d52b305ccc8b244665f35e1eef8c9d8864eb74",
+      "sourceContentsSha256": "678faf857b3e36e4fad6f4385026b4494c4f346fff8410a55068535c9e58862f",
+      "imageSha256": "29bfe7e97c120068b514491f54ee1259c4f66974d5289a9319b8a0e53212e229",
+      "pdfSha256": "60ea4dba7532f606eef17560c798d0a416a7ee549c09dffe5d5400954759d5b0"
+    },
+    {
+      "sourcePage": 180,
+      "sourceRenderSha256": "975ea721593f5e7c2c515c5f23818ed6b9442e8062c0c3c106f162aa9a2f2048",
+      "sourceContentsSha256": "301b562e159bfd06e7aa84e1ad4c317bd79d8ac69c6d76ab79fc663684deb8ad",
+      "imageSha256": "7a3bc7d763041e1deb590a8adacefb89884e239f6961a9c8bce7703b7e6b8827",
+      "pdfSha256": "7b6041d75a97c44b20b3489857475de526b3f2023872260f6818e381379d6288"
+    },
+    {
+      "sourcePage": 293,
+      "sourceRenderSha256": "4476c7cc6d8a1672f0ae69dd149c3e76d40de1a14c89b45247740aee80bedf37",
+      "sourceContentsSha256": "9e52fb8e5b8ec005630b23a705b802f79ee19da3beb46da4ca15cd440655f624",
+      "imageSha256": "3d2f726c1e8b25319ce06dc896b4435e095f4abccd7bca99c4a37be29a8bfd7f",
+      "pdfSha256": "ddded6b6d93a1a52637bda1cdf40e4e7b07471851128be648b3fc1786416c830"
+    },
+    {
+      "sourcePage": 344,
+      "sourceRenderSha256": "5d0421924d82d75a3bcbfe5a56e9b49b1ef1879f43cb133d1a857a1e3cb86a16",
+      "sourceContentsSha256": "faa148856b36e205c71b3daa14d38352b3738239f9a431822f87a63560a78089",
+      "imageSha256": "7a6d3b12f28d156594dd2d086d341334237e23206a9f36aacdeef3e240581212",
+      "pdfSha256": "16664180f4ef762a4e1c2b0aabbfe5002ddf0ca32e7bd502e0593c38a27ed232"
+    },
+    {
+      "sourcePage": 491,
+      "sourceRenderSha256": "ec849dcd0e33d0901aff31f93d141b188ab5ca11518a0a08cafad2cc0db56dc7",
+      "sourceContentsSha256": "35211ae837d2bb16b187bb2594d271bbcfd16425144c8f87e6bf05a692d3471d",
+      "imageSha256": "92d6b4efb9b36e30a47324060920db7572fdd2c0a5dfe53cfcf0c7e25066b9fe",
+      "pdfSha256": "c34ffbc19ba8ecd6978abac3b29692081e4b333ca1932dc124a356f5210fd8b7"
+    }
+  ]
+}

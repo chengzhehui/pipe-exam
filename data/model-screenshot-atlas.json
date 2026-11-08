@@ -1,0 +1,188 @@
+{
+  "sourceDirectory": "docs/模型截图",
+  "numbering": "numeric filenames 1.png through 10.png",
+  "views": [
+    {
+      "figureNumber": 1,
+      "label": {
+        "zh": "图1",
+        "en": "Figure 1"
+      },
+      "drawingRef": "模型截图图1 / Model screenshot 1",
+      "url": "/model-screenshot-atlas/figure-1-672466047f.webp",
+      "width": 1910,
+      "height": 1035
+    },
+    {
+      "figureNumber": 2,
+      "label": {
+        "zh": "图2",
+        "en": "Figure 2"
+      },
+      "drawingRef": "模型截图图2 / Model screenshot 2",
+      "url": "/model-screenshot-atlas/figure-2-aa3fa95c08.webp",
+      "width": 1920,
+      "height": 1030
+    },
+    {
+      "figureNumber": 3,
+      "label": {
+        "zh": "图3",
+        "en": "Figure 3"
+      },
+      "drawingRef": "模型截图图3 / Model screenshot 3",
+      "url": "/model-screenshot-atlas/figure-3-cc24ba51b7.webp",
+      "width": 1920,
+      "height": 1030
+    },
+    {
+      "figureNumber": 4,
+      "label": {
+        "zh": "图4",
+        "en": "Figure 4"
+      },
+      "drawingRef": "模型截图图4 / Model screenshot 4",
+      "url": "/model-screenshot-atlas/figure-4-efd959b71c.webp",
+      "width": 1920,
+      "height": 1030
+    },
+    {
+      "figureNumber": 5,
+      "label": {
+        "zh": "图5",
+        "en": "Figure 5"
+      },
+      "drawingRef": "模型截图图5 / Model screenshot 5",
+      "url": "/model-screenshot-atlas/figure-5-e8a7f3f27a.webp",
+      "width": 1920,
+      "height": 1030
+    },
+    {
+      "figureNumber": 6,
+      "label": {
+        "zh": "图6",
+        "en": "Figure 6"
+      },
+      "drawingRef": "模型截图图6 / Model screenshot 6",
+      "url": "/model-screenshot-atlas/figure-6-d8caee2d72.webp",
+      "width": 1920,
+      "height": 1030
+    },
+    {
+      "figureNumber": 7,
+      "label": {
+        "zh": "图7",
+        "en": "Figure 7"
+      },
+      "drawingRef": "模型截图图7 / Model screenshot 7",
+      "url": "/model-screenshot-atlas/figure-7-02864415cb.webp",
+      "width": 1920,
+      "height": 965
+    },
+    {
+      "figureNumber": 8,
+      "label": {
+        "zh": "图8",
+        "en": "Figure 8"
+      },
+      "drawingRef": "模型截图图8 / Model screenshot 8",
+      "url": "/model-screenshot-atlas/figure-8-40770fce04.webp",
+      "width": 1920,
+      "height": 1030
+    },
+    {
+      "figureNumber": 9,
+      "label": {
+        "zh": "图9",
+        "en": "Figure 9"
+      },
+      "drawingRef": "模型截图图9 / Model screenshot 9",
+      "url": "/model-screenshot-atlas/figure-9-558b5ac7d8.webp",
+      "width": 1920,
+      "height": 1030
+    },
+    {
+      "figureNumber": 10,
+      "label": {
+        "zh": "图10",
+        "en": "Figure 10"
+      },
+      "drawingRef": "模型截图图10 / Model screenshot 10",
+      "url": "/model-screenshot-atlas/figure-10-5b21ca192a.webp",
+      "width": 1920,
+      "height": 1030
+    }
+  ],
+  "audit": [
+    {
+      "figureNumber": 1,
+      "sourceFile": "1.png",
+      "sourceSha256": "e02bc74d9a31d6f7a78d57ef05021ed9c1dac1f1b97f7aee6a6778b1d0e2b96c",
+      "sourcePixelSha256": "3671b3c8ff879cb8642e0be229f3a1b449c6d370da0537917238c7cf0a8c8828",
+      "imageSha256": "672466047fef0292bb24ac3af9dd7beb1b130389cf5618efd7f775078796d638"
+    },
+    {
+      "figureNumber": 2,
+      "sourceFile": "2.png",
+      "sourceSha256": "e63965d24712dc81afa23ee34416206307fabb0530cd2fe31b30da7829054e2d",
+      "sourcePixelSha256": "cbccdf619e9c1b2b05c6d7cb91a398ba72c865547800901644846813b78bd15a",
+      "imageSha256": "aa3fa95c08212cfacc72ea250d09d1dc9b80e0cfc01791c9c30621d0c5cc4585"
+    },
+    {
+      "figureNumber": 3,
+      "sourceFile": "3.png",
+      "sourceSha256": "f5e4dc3a1ff8de70900a1be4e7affd6c68d1e7137bf07da4c2141ec12cd0a219",
+      "sourcePixelSha256": "ae71330d64e113300bc5eee2824817e484c30ac34b177a08390872c84e29b852",
+      "imageSha256": "cc24ba51b7111e2a047382389cc9a22d34462e8c2073e9099c887bad6dd7fc4e"
+    },
+    {
+      "figureNumber": 4,
+      "sourceFile": "4.png",
+      "sourceSha256": "4f878f631f8dc88687738c06fac5970ebc79b4120e4ddb7b67ffbddd5668fb3f",
+      "sourcePixelSha256": "2be91b8d720a7da266782902598df34414dd09fafce46fc8b2031d64b0fac630",
+      "imageSha256": "efd959b71c9a3c0b6451bddd6ccf0c289c390ae5f82de33c567b43ce1b0f4925"
+    },
+    {
+      "figureNumber": 5,
+      "sourceFile": "5.png",
+      "sourceSha256": "80f6a13714759af3acdc15f45bd91f651776373427b7be4a386b3c74b5864e04",
+      "sourcePixelSha256": "c04cbca45d2f623ba1a3b219c6bf66d21a2a12f428dd9b92a7f093e420b91c3b",
+      "imageSha256": "e8a7f3f27a787934028899ce6cce340bca56a82454d571737683300ed039245f"
+    },
+    {
+      "figureNumber": 6,
+      "sourceFile": "6.png",
+      "sourceSha256": "e41a9ed491d5fb19de6359b99558cee835ebae81694db517e9088eebad815f68",
+      "sourcePixelSha256": "67ea662fac36a2bb06cf5f332b6f1a49c911826ac8857a346d56dd10e5ed1fb4",
+      "imageSha256": "d8caee2d72b15b843630510989386ed165e165d2b13e4647977e7c1aa322a2af"
+    },
+    {
+      "figureNumber": 7,
+      "sourceFile": "7.png",
+      "sourceSha256": "8eca3df496f23786896e3fd02788071b3b53ecde56bdfb5e79713b5cf3aee78c",
+      "sourcePixelSha256": "28aa09d4ed808c82316a49823e8dfe7d5c0de43b8eb6f0b482107edb76831d63",
+      "imageSha256": "02864415cbc205c800858c86eaf91805723de389b99272a5a09b5fdbb3167ac4"
+    },
+    {
+      "figureNumber": 8,
+      "sourceFile": "8.png",
+      "sourceSha256": "731c714192d00739ce86a76431323fd847121f52f28496fda4a564fbcc2d6d3f",
+      "sourcePixelSha256": "3caf756c5913819a4c6e1e5397f39d71c5ff207749eaf0bdb18e1a3dd1582af6",
+      "imageSha256": "40770fce043ecc3714636aeac71a69b7d24c3e60ead35342fb994be4f4c35a57"
+    },
+    {
+      "figureNumber": 9,
+      "sourceFile": "9.png",
+      "sourceSha256": "5c852100ec98093ff4ab9db643d565f128f2c4565ae9353ca02add017ae8175d",
+      "sourcePixelSha256": "97f005b4010cdae85386bbf800df8bddb507a2d16d08d73d4623230d4bea454d",
+      "imageSha256": "558b5ac7d85af12a7afc93039aa6b8d7a6921ebe1f11637018826877553d6ea6"
+    },
+    {
+      "figureNumber": 10,
+      "sourceFile": "10.png",
+      "sourceSha256": "e9a97d764d54d9923cfd955950fd76849f78336900a4df11628ca2c447ff7940",
+      "sourcePixelSha256": "86ca2d18e78cc1aec068e6674a15d9f4608020fe5bc366c4827a5d3c689d2477",
+      "imageSha256": "5b21ca192a6f0047967386bf8f5af59f8c68f7265cab2363efecc2d3e49846d2"
+    }
+  ]
+}
