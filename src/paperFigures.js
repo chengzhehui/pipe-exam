@@ -24,3 +24,7 @@ export function paperStem(question, numbers) {
     en: question.stem.en.replace(/practical figure\s*\d+/gi, `figure ${numbers[0]}`),
   }
 }
+
+export function figureIsLandscape(figure, width = figure.view.width, height = figure.view.height) {
+  return figure.kind === 'model' || (Number(width) > 0 && Number(height) > 0 && Number(width) > Number(height))
+}

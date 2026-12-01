@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { paperFigures,paperStem } from '../src/paperFigures.js'
+import { paperFigures,paperStem,figureIsLandscape } from '../src/paperFigures.js'
 import { rivetQuestions } from '../server/rivet-questions.mjs'
 
 test('compact papers number shared figures once and map all practical stems to the same attachment numbers',()=>{
@@ -23,4 +23,11 @@ test('different PDF pages receive different figure numbers and image/model attac
   const result=paperFigures(paper)
   assert.deepEqual(result.references,[[1],[2],[1],[3],[4]])
   assert.deepEqual(result.figures.map(f=>f.kind),['pdf','pdf','image','model'])
+})
+
+test('paper attachment orientation follows the actual drawing dimensions and treats model views as landscape',()=>{
+  assert.equal(figureIsLandscape({kind:'image',view:{width:1600,height:900}}),true)
+  assert.equal(figureIsLandscape({kind:'image',view:{width:900,height:1600}}),false)
+  assert.equal(figureIsLandscape({kind:'image',view:{}},2400,1600),true)
+  assert.equal(figureIsLandscape({kind:'model',view:{}}),true)
 })

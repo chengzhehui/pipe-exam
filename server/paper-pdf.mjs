@@ -84,10 +84,14 @@ export async function exportPapersPdf(papers, { port, cookie, signal }) {
         const pdfOptions = { format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
           headerTemplate: '<span></span>', footerTemplate: `<div style="font-size:9px;width:100%;text-align:center;color:#64748b">${assignment.code} · <span class="pageNumber"></span> / <span class="totalPages"></span></div>`,
           margin: { top: '12mm', right: '12mm', bottom: '15mm', left: '12mm' } }
-        const textStyle = await page.addStyleTag({content:'@media print{.paper-attachment{display:none!important}}'})
-        const bytes = await page.pdf(pdfOptions)
-        await textStyle.evaluate(element=>element.remove())
-        const document = await PDFDocument.load(bytes)
+        // Render text in a separate document with no image/model DOM, not merely hidden attachments.
+        const textPage = await context.newPage()
+        let document
+        try {
+          await textPage.goto(`${base}/#paper=${paper.id}&mode=questions`,{waitUntil:'domcontentloaded',timeout:30000})
+          await textPage.waitForFunction(()=>document.querySelector('[data-paper-state]')?.getAttribute('data-paper-state')==='ready',{timeout:30000})
+          document = await PDFDocument.load(await textPage.pdf(pdfOptions))
+        } finally { await textPage.close() }
         const { figures } = paperFigures(paper)
         for (const copied of await merged.copyPages(document,document.getPageIndices())) merged.addPage(copied)
         for (const figure of figures) {
