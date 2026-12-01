@@ -45,6 +45,7 @@ test('dev runner serves LAN pages and API proxy, saves locally and releases both
     const base=`http://127.0.0.1:${web}`
     await waitFor(base+'/api/health',run)
     assert.match(await (await fetch(base)).text(),/src\/main.js/)
+    for(const route of ['/pipe-exam','/pipe-exam/','/rivet-exam','/rivet-exam/'])assert.match(await (await fetch(base+route)).text(),/src\/main.js/)
     assert.equal((await (await fetch(base+'/api/health')).json()).resultStorage,'local')
     const lan=lanUrls(undefined,web)[0]
     if(lan)assert.equal((await fetch(lan+'api/health')).status,200)
@@ -52,7 +53,11 @@ test('dev runner serves LAN pages and API proxy, saves locally and releases both
     const startExam=await fetch(origin+'/api/attempts',{method:'POST',headers:{'Content-Type':'application/json',Origin:origin},body:JSON.stringify({name:'LAN local candidate',code:'njncc'})})
     assert.equal(startExam.status,201)
     const attempt=await startExam.json();assert.equal(attempt.questions.length,16)
-    const response=await fetch(origin+`/api/attempts/${attempt.id}/submit`,{method:'POST',headers:{'Content-Type':'application/json',Origin:origin},body:JSON.stringify({drafts:{'FT-01':{response:'通过局域网本地交卷'}}})})
+    for(const [i,q] of attempt.questions.slice(0,-1).entries()) {
+      const next=await fetch(origin+`/api/attempts/${attempt.id}/next`,{method:'POST',headers:{'Content-Type':'application/json',Origin:origin},body:JSON.stringify({questionId:q.id,...(i===0?{answer:{response:'通过局域网本地交卷'}}:{})})})
+      assert.equal(next.status,200)
+    }
+    const response=await fetch(origin+`/api/attempts/${attempt.id}/submit`,{method:'POST',headers:{'Content-Type':'application/json',Origin:origin},body:JSON.stringify({drafts:{}})})
     assert.equal(response.status,200);assert.equal((await response.json()).storageStatus,'saved')
     assert.equal(JSON.parse(readFileSync(join(data,'attempts',attempt.id+'.json'),'utf8')).answers['FT-01'].response,'通过局域网本地交卷')
     assert.match(run.output(),/Python is not required/)

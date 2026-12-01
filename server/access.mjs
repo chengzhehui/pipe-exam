@@ -67,7 +67,7 @@ export function logoutAdmin(req, res) {
   setSessionCookie(req, res, '', 0)
 }
 export function listExamCodes() { return loadCodes().slice().reverse() }
-export function generateExamCodes(count = 1) {
+export function generateExamCodes(count = 1, assignments = []) {
   if (!Number.isInteger(count) || count < 1 || count > 100) throw new AccessError(400, '每次可生成1—100个验证码。', 'Generate between 1 and 100 codes at a time.')
   const codes = loadCodes(), existing = new Set(codes.map(row => row.code)), created = []
   for (let i = 0; i < count; i++) {
@@ -75,20 +75,24 @@ export function generateExamCodes(count = 1) {
     do { code = Array.from({ length: 5 }, () => alphabet[randomInt(alphabet.length)]).join('') }
     while (existing.has(code) || code === 'NJNCC' || !/[A-Z]/.test(code) || !/[0-9]/.test(code))
     existing.add(code)
-    created.push({ code, createdAt: new Date().toISOString(), usedAt: null, candidateName: null, attemptId: null })
+    created.push({ code, createdAt: new Date().toISOString(), usedAt: null, candidateName: null, attemptId: null, ...(assignments[i] || {}) })
   }
   saveCodes([...codes, ...created])
   return created
 }
 // Synchronous creation + durable consumption run in one Node event-loop turn.
 // No await is allowed between validation and saving usage, so concurrent requests cannot reuse a code.
-export function redeemExamCode(value, create) {
+export function redeemExamCode(value, create, identity) {
   const code = typeof value === 'string' ? value.trim().toUpperCase() : ''
   if (!/^[A-Z0-9]{5}$/.test(code)) throw new AccessError(403, '请输入5位考试验证码。', 'Enter a five-character exam access code.')
   if (code === 'NJNCC') return create()
   const codes = loadCodes(), row = codes.find(row => row.code === code && !row.usedAt)
   if (!row) throw new AccessError(403, '验证码无效或已使用，请联系管理员。', 'Code is invalid or already used. Contact the administrator.')
-  const attempt = create() // A failed attempt creation must leave the code available.
+  if (row.preparedAttemptId && identity) {
+    const name = String(identity.name || '').trim().replace(/\s+/g, ' ')
+    if (name.toLowerCase() !== row.candidateName.toLowerCase() || identity.examType !== row.examType) throw new AccessError(403, '姓名或考试工种与预分配名单不一致，请核对后重试。', 'Name or trade does not match the assigned roster. Check and try again.')
+  }
+  const attempt = create(row) // A failed attempt creation must leave the code available.
   if (attempt?.then) throw new Error('Access-code redemption requires synchronous attempt creation')
   row.usedAt = new Date().toISOString(); row.candidateName = attempt.name; row.attemptId = attempt.id
   saveCodes(codes)

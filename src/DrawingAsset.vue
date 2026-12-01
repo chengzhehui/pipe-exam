@@ -54,11 +54,12 @@ onBeforeUnmount(() => { if (expanded.value) document.body.style.overflow = previ
 <template>
   <section class="iso-drawing question-asset">
     <p v-if="asset.drawingNumber" class="iso-source">{{ asset.drawingNumber }}<template v-if="asset.sourcePage"> · PDF {{ asset.sourcePage }}</template><br>{{asset.atlasLabel ? `${asset.atlasLabel.zh} / ${asset.atlasLabel.en}` : asset.manualSelection?'支架图集 / Support drawing atlas':'原始项目图纸 / Original project drawing'}}</p>
-    <div class="iso-views" :class="{'page-views':asset.manualSelection}" aria-label="图纸视图 / Drawing views">
+    <div v-if="!asset.randomSelection && views.length > 1" class="iso-views" :class="{'page-views':asset.manualSelection}" aria-label="图纸视图 / Drawing views">
       <button v-for="(view, index) in views" :key="view.url" type="button" :class="{ active: selected === index }" :aria-pressed="selected === index" @click="selectView(index)">{{ view.label.zh }}<small v-if="view.label.en !== view.label.zh">{{ view.label.en }}</small></button>
     </div>
     <p v-if="!current" class="page-placeholder">请考官点击上方{{asset.selectorLabel?.zh || '页码'}}选择图纸。<br>Examiner: select a drawing above.</p>
     <p v-else-if="asset.manualSelection" class="selected-page">当前图纸：{{current.label.zh}} / Selected drawing: {{current.label.en}}</p>
+    <p v-if="asset.randomSelection && current" class="selected-page">本题抽取：{{current.label.zh}} / Selected: {{current.label.en}}</p>
     <p v-if="current?.drawingNumber" class="iso-source">原图号 / Original drawing: {{current.drawingNumber}}</p>
     <button v-if="current" class="iso-preview" type="button" aria-label="放大图纸 / Enlarge drawing" @click="expanded = true"><img :src="current.url" :alt="current.label.zh + ' / ' + current.label.en" loading="lazy" @error="failed = true"><span>点击放大 / Tap to enlarge</span></button>
     <p v-if="failed" role="alert">图纸加载失败，请重试或打开PDF / Image unavailable. Retry or open PDF.</p>

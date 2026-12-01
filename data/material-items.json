@@ -1,0 +1,1471 @@
+{
+  "version": 1,
+  "status": "draft_for_review",
+  "source": "iso-material-audit.json / original PDF BOM",
+  "pages": [
+    {
+      "page": 1,
+      "drawingNumber": "4-268-52-0506-N2-UAD",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "4",
+          "itemCode": "PIP-541SG.0150-04",
+          "quantity": "0.6 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-40",
+          "referenceAnswer": "管子；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.6 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-40。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "2",
+          "itemCode": "PIP-541SG.0151-02",
+          "quantity": "0.1 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80",
+          "referenceAnswer": "管子；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.1 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "偏心异径管",
+          "npd": "6X4",
+          "itemCode": "ERE-551RF.0720-0604",
+          "quantity": "1",
+          "description": "ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-40xS-40",
+          "referenceAnswer": "偏心异径管；图示规格6X4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-40xS-40。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "异径三通",
+          "npd": "4X2",
+          "itemCode": "RTEE-551RF.0728-0402",
+          "quantity": "1",
+          "description": "REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-40xS-80",
+          "referenceAnswer": "异径三通；图示规格4X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-40xS-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "90度弯头",
+          "npd": "4",
+          "itemCode": "90E-551EF.0244-04",
+          "quantity": "2",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-40",
+          "referenceAnswer": "90度弯头；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-40。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "法兰",
+          "npd": "6",
+          "itemCode": "FL1-561WBC0029-06",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,300#, RF,S-40",
+          "referenceAnswer": "法兰；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,300#, RF,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "法兰",
+          "npd": "4",
+          "itemCode": "FLG-561WBC0026-04",
+          "quantity": "2",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-40",
+          "referenceAnswer": "法兰；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "法兰",
+          "npd": "2",
+          "itemCode": "FLG-561WBC0027-02",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-80",
+          "referenceAnswer": "法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 9,
+          "nameZh": "八字盲板",
+          "npd": "6",
+          "itemCode": "F8F1-561FP.0042-06",
+          "quantity": "1",
+          "description": "FIGURE 8,CS,A516 GR.70,B16.48,300#,RF",
+          "referenceAnswer": "八字盲板；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FIGURE 8,CS,A516 GR.70,B16.48,300#,RF。 主要缩写：RF＝突面。"
+        },
+        {
+          "itemNo": 10,
+          "nameZh": "垫片",
+          "npd": "6",
+          "itemCode": "GASB-574SD.0036-06",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,RF",
+          "referenceAnswer": "垫片；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,RF。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 11,
+          "nameZh": "垫片",
+          "npd": "4",
+          "itemCode": "GASA-574SD.0070-04",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 12,
+          "nameZh": "垫片",
+          "npd": "2",
+          "itemCode": "GASA-574SD.0070-02",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "3/4",
+          "itemCode": "STU-572SC.0030-D155",
+          "quantity": "12",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 155mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格3/4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量12，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 155mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SC.0030-C85",
+          "quantity": "8",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 85mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量8，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 85mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SC.0030-C95",
+          "quantity": "16",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 95mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量16，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 95mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 16,
+          "nameZh": "球阀",
+          "npd": "4",
+          "itemCode": "BAL-511BA.0148-04",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER",
+          "referenceAnswer": "球阀；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER。 主要缩写：RF＝突面；RB＝缩径；LEVER＝手柄操作；FLOATING＝浮动球。"
+        },
+        {
+          "itemNo": 17,
+          "nameZh": "球阀",
+          "npd": "2",
+          "itemCode": "BAL-511BA.0148-02",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER",
+          "referenceAnswer": "球阀；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER。 主要缩写：RF＝突面；RB＝缩径；LEVER＝手柄操作；FLOATING＝浮动球。"
+        },
+        {
+          "itemNo": 18,
+          "nameZh": "盲法兰",
+          "npd": "2",
+          "itemCode": "FBL-561BBC0004-02",
+          "quantity": "1",
+          "description": "BLIND FLANGE,A105N,B16.5,150#,RF",
+          "referenceAnswer": "盲法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,150#,RF。 主要缩写：RF＝突面。"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "drawingNumber": "2-58-53-2602-FGM-S17",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "6",
+          "itemCode": "PIP-541SG.0340-06",
+          "quantity": "2.7 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-40",
+          "referenceAnswer": "管子；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2.7 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-40。 主要缩写：SMLS＝无缝；B.E.＝坡口端；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "2",
+          "itemCode": "PIP-541SG.0342-02",
+          "quantity": "2.0 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-160",
+          "referenceAnswer": "管子；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2.0 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-160。 主要缩写：SMLS＝无缝；B.E.＝坡口端；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "对焊支管台",
+          "npd": "6X2",
+          "itemCode": "WOL-551WBA0036-0602",
+          "quantity": "1",
+          "description": "WELDOLET,A105N,MSS SP-97,B.W.,SOUR SERVICE.,S-40xS-160",
+          "referenceAnswer": "对焊支管台；图示规格6X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：WELDOLET,A105N,MSS SP-97,B.W.,SOUR SERVICE.,S-40xS-160。 主要缩写：B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "90度弯头",
+          "npd": "6",
+          "itemCode": "90E-551EF.1058-06",
+          "quantity": "2",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40",
+          "referenceAnswer": "90度弯头；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "45度弯头",
+          "npd": "6",
+          "itemCode": "45E-551EF.1077-06",
+          "quantity": "1",
+          "description": "45 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40",
+          "referenceAnswer": "45度弯头；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：45 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "等径三通",
+          "npd": "2X2",
+          "itemCode": "ETEE-551EF.1073-02",
+          "quantity": "1",
+          "description": "EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-160",
+          "referenceAnswer": "等径三通；图示规格2X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-160。 主要缩写：SMLS＝无缝；B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "同心异径管",
+          "npd": "2X1",
+          "itemCode": "CRE-551RF.2866-0201",
+          "quantity": "1",
+          "description": "CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-160xS-160",
+          "referenceAnswer": "同心异径管；图示规格2X1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-160xS-160。 主要缩写：SMLS＝无缝；B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "90度弯头",
+          "npd": "2",
+          "itemCode": "90E-551EF.1060-02",
+          "quantity": "3",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-160",
+          "referenceAnswer": "90度弯头；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量3，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-160。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 9,
+          "nameZh": "法兰",
+          "npd": "6",
+          "itemCode": "FLG-561WBC0012-06",
+          "quantity": "2",
+          "description": "FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-40",
+          "referenceAnswer": "法兰；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 10,
+          "nameZh": "法兰",
+          "npd": "2",
+          "itemCode": "FLG-561WBC0014-02",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-160",
+          "referenceAnswer": "法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-160。 主要缩写：W.N.＝带颈对焊；RF＝突面；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 11,
+          "nameZh": "法兰",
+          "npd": "1",
+          "itemCode": "FLG-561WBC0014-01",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-160",
+          "referenceAnswer": "法兰；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-160。 主要缩写：W.N.＝带颈对焊；RF＝突面；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 12,
+          "nameZh": "垫片",
+          "npd": "6",
+          "itemCode": "GASB-574SD.0072-06",
+          "quantity": "1",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF",
+          "referenceAnswer": "垫片；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "垫片",
+          "npd": "2",
+          "itemCode": "GASB-574SD.0072-02",
+          "quantity": "1",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF",
+          "referenceAnswer": "垫片；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "垫片",
+          "npd": "1",
+          "itemCode": "GASB-574SD.0072-01",
+          "quantity": "1",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF",
+          "referenceAnswer": "垫片；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "3/4",
+          "itemCode": "STU-572SG.0012-D130",
+          "quantity": "12",
+          "description": "STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 130mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格3/4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量12，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 130mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 16,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SG.0012-C90",
+          "quantity": "8",
+          "description": "STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 90mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量8，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 90mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 17,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SG.0012-C85",
+          "quantity": "4",
+          "description": "STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 85mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 85mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 18,
+          "nameZh": "球阀",
+          "npd": "6",
+          "itemCode": "BAL-511BB.0215-06",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,300#,RF,TRUNNION BALL,TRIM:SS316 SEAT: RPTFE,SOUR SERVICE,LEVER",
+          "referenceAnswer": "球阀；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,300#,RF,TRUNNION BALL,TRIM:SS316 SEAT: RPTFE,SOUR SERVICE,LEVER。 主要缩写：RF＝突面；RB＝缩径；SOUR＝含硫工况；LEVER＝手柄操作；TRUNNION＝固定球。"
+        },
+        {
+          "itemNo": 19,
+          "nameZh": "盲法兰",
+          "npd": "1",
+          "itemCode": "FBL-561BBC0008-01",
+          "quantity": "1",
+          "description": "BLIND FLANGE,A105N,B16.5,300#,RF, SOUR SERVICE.",
+          "referenceAnswer": "盲法兰；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,300#,RF, SOUR SERVICE.。 主要缩写：RF＝突面；SOUR＝含硫工况。"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "drawingNumber": "2-233-52-0362-LS-AAC_0",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "4",
+          "itemCode": "PIP-541SG.0151-04",
+          "quantity": "0.2 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80",
+          "referenceAnswer": "管子；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.2 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "3",
+          "itemCode": "PIP-541SG.0151-03",
+          "quantity": "0.9 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80",
+          "referenceAnswer": "管子；图示规格3英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.9 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "管子",
+          "npd": "2",
+          "itemCode": "PIP-541SG.0191-02",
+          "quantity": "0.1 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-160",
+          "referenceAnswer": "管子；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.1 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-160。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "等径三通",
+          "npd": "4X4",
+          "itemCode": "ETEE-551EF.0254-04",
+          "quantity": "1",
+          "description": "EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "等径三通；图示规格4X4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "偏心异径管",
+          "npd": "4X3",
+          "itemCode": "ERE-551RF.0724-0403",
+          "quantity": "1",
+          "description": "ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80",
+          "referenceAnswer": "偏心异径管；图示规格4X3英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "异径三通",
+          "npd": "4X2",
+          "itemCode": "RTEE-551RF.0780-0402",
+          "quantity": "1",
+          "description": "REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-80xS-160",
+          "referenceAnswer": "异径三通；图示规格4X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-80xS-160。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "90度弯头",
+          "npd": "3",
+          "itemCode": "90E-551EF.0246-03",
+          "quantity": "1",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "90度弯头；图示规格3英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "法兰",
+          "npd": "4",
+          "itemCode": "FLG-561WBC0027-04",
+          "quantity": "2",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-80",
+          "referenceAnswer": "法兰；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 9,
+          "nameZh": "法兰",
+          "npd": "3",
+          "itemCode": "FLG-561WBC0027-03",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-80",
+          "referenceAnswer": "法兰；图示规格3英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 10,
+          "nameZh": "法兰",
+          "npd": "2",
+          "itemCode": "FLG-561WBC0095-02",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-160",
+          "referenceAnswer": "法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-160。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 12,
+          "nameZh": "垫片",
+          "npd": "4",
+          "itemCode": "GASA-574SD.0070-04",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "垫片",
+          "npd": "2",
+          "itemCode": "GASA-574SD.0070-02",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SC.0030-C85",
+          "quantity": "8",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2 NUTS,COATED WITH FLUOROCARBON POLYMER - 85mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量8，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2 NUTS,COATED WITH FLUOROCARBON POLYMER - 85mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SC.0030-C95",
+          "quantity": "16",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2 NUTS,COATED WITH FLUOROCARBON POLYMER - 95mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量16，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2 NUTS,COATED WITH FLUOROCARBON POLYMER - 95mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 16,
+          "nameZh": "球阀",
+          "npd": "4",
+          "itemCode": "BAL-511BA.0148-04",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER",
+          "referenceAnswer": "球阀；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER。 主要缩写：RF＝突面；RB＝缩径；LEVER＝手柄操作；FLOATING＝浮动球。"
+        },
+        {
+          "itemNo": 17,
+          "nameZh": "球阀",
+          "npd": "2",
+          "itemCode": "BAL-511BA.0148-02",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER",
+          "referenceAnswer": "球阀；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER。 主要缩写：RF＝突面；RB＝缩径；LEVER＝手柄操作；FLOATING＝浮动球。"
+        },
+        {
+          "itemNo": 18,
+          "nameZh": "盲法兰",
+          "npd": "2",
+          "itemCode": "FBL-561BBC0004-02",
+          "quantity": "1",
+          "description": "BLIND FLANGE,A105N,B16.5,150#,RF",
+          "referenceAnswer": "盲法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,150#,RF。 主要缩写：RF＝突面。"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "drawingNumber": "4-213-52-0201-STL-PBB_0",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "6",
+          "itemCode": "PIP-541SG.0150-06",
+          "quantity": "1.7 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-40",
+          "referenceAnswer": "管子；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1.7 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-40。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "2",
+          "itemCode": "PIP-541SG.0151-02",
+          "quantity": "0.2 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80",
+          "referenceAnswer": "管子；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.2 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "异径三通",
+          "npd": "6X4",
+          "itemCode": "RTEE-551RF.0727-0604",
+          "quantity": "1",
+          "description": "REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-40xS-40",
+          "referenceAnswer": "异径三通；图示规格6X4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-40xS-40。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "偏心异径管",
+          "npd": "6X3",
+          "itemCode": "ERE-551RF.0720-0603",
+          "quantity": "1",
+          "description": "ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-40xS-40",
+          "referenceAnswer": "偏心异径管；图示规格6X3英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-40xS-40。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "对焊支管台",
+          "npd": "6X2",
+          "itemCode": "WOL-551WBA0049-0602",
+          "quantity": "2",
+          "description": "WELDOLET,A105N,MSS SP-97,B.W.,S-40xS-80",
+          "referenceAnswer": "对焊支管台；图示规格6X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：WELDOLET,A105N,MSS SP-97,B.W.,S-40xS-80。 主要缩写：B.W.＝对焊。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "90度弯头",
+          "npd": "6",
+          "itemCode": "90E-551EF.0244-06",
+          "quantity": "1",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-40",
+          "referenceAnswer": "90度弯头；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-40。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "法兰",
+          "npd": "6",
+          "itemCode": "FLG-561WBC0026-06",
+          "quantity": "2",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-40",
+          "referenceAnswer": "法兰；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "法兰",
+          "npd": "4",
+          "itemCode": "FLG-561WBC0026-04",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-40",
+          "referenceAnswer": "法兰；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 9,
+          "nameZh": "法兰",
+          "npd": "3",
+          "itemCode": "FLG-561WBC0026-03",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-40",
+          "referenceAnswer": "法兰；图示规格3英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 10,
+          "nameZh": "法兰",
+          "npd": "2",
+          "itemCode": "FLG-561WBC0027-02",
+          "quantity": "2",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-80",
+          "referenceAnswer": "法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "垫片",
+          "npd": "6",
+          "itemCode": "GASA-574SD.0070-06",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "垫片",
+          "npd": "2",
+          "itemCode": "GASA-574SD.0070-02",
+          "quantity": "4",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "3/4",
+          "itemCode": "STU-572SJ.0013-D105",
+          "quantity": "16",
+          "description": "STUD BOLTS,A193 GR.B16,A194 GR.7,B18.2.1,B18.2.2,2 NUTS,WITH SUITABLE COATINGS FOR TEMP 200 DEG C AND ABOVE - 105mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格3/4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量16，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B16,A194 GR.7,B18.2.1,B18.2.2,2 NUTS,WITH SUITABLE COATINGS FOR TEMP 200 DEG C AND ABOVE - 105mm LENGTH。 主要缩写：NUTS＝螺母。"
+        },
+        {
+          "itemNo": 16,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SJ.0013-C85",
+          "quantity": "16",
+          "description": "STUD BOLTS,A193 GR.B16,A194 GR.7,B18.2.1,B18.2.2,2 NUTS,WITH SUITABLE COATINGS FOR TEMP 200 DEG C AND ABOVE - 85mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量16，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B16,A194 GR.7,B18.2.1,B18.2.2,2 NUTS,WITH SUITABLE COATINGS FOR TEMP 200 DEG C AND ABOVE - 85mm LENGTH。 主要缩写：NUTS＝螺母。"
+        },
+        {
+          "itemNo": 17,
+          "nameZh": "闸阀",
+          "npd": "6",
+          "itemCode": "GAT-511GA.0490-06",
+          "quantity": "1",
+          "description": "GATE VALVE,A216 WCB,API 600,B16.34,BOLTED BONNET,150#,RF,PARALLEL-SLIDE TYPE,O.S. & Y.,13CR+HF,HANDWHEEL",
+          "referenceAnswer": "闸阀；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GATE VALVE,A216 WCB,API 600,B16.34,BOLTED BONNET,150#,RF,PARALLEL-SLIDE TYPE,O.S. & Y.,13CR+HF,HANDWHEEL。 主要缩写：RF＝突面；HANDWHEEL＝手轮操作。"
+        },
+        {
+          "itemNo": 18,
+          "nameZh": "闸阀",
+          "npd": "2",
+          "itemCode": "GAT-511GA.0490-02",
+          "quantity": "2",
+          "description": "GATE VALVE,A216 WCB,API 600,B16.34,BOLTED BONNET,150#,RF,PARALLEL-SLIDE TYPE,O.S. & Y.,13CR+HF,HANDWHEEL",
+          "referenceAnswer": "闸阀；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GATE VALVE,A216 WCB,API 600,B16.34,BOLTED BONNET,150#,RF,PARALLEL-SLIDE TYPE,O.S. & Y.,13CR+HF,HANDWHEEL。 主要缩写：RF＝突面；HANDWHEEL＝手轮操作。"
+        },
+        {
+          "itemNo": 19,
+          "nameZh": "盲法兰",
+          "npd": "2",
+          "itemCode": "FBL-561BBC0004-02",
+          "quantity": "2",
+          "description": "BLIND FLANGE,A105N,B16.5,150#,RF",
+          "referenceAnswer": "盲法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,150#,RF。 主要缩写：RF＝突面。"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "drawingNumber": "4-177-52-1017-N2-RED",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "4",
+          "itemCode": "PIP-541SG.0151-04",
+          "quantity": "16.5 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80",
+          "referenceAnswer": "管子；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量16.5 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "等径三通",
+          "npd": "4X4",
+          "itemCode": "ETEE-551EF.0254-04",
+          "quantity": "1",
+          "description": "EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "等径三通；图示规格4X4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "同心异径管",
+          "npd": "4X2",
+          "itemCode": "CRE-551RF.0717-0402",
+          "quantity": "1",
+          "description": "CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80",
+          "referenceAnswer": "同心异径管；图示规格4X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "90度弯头",
+          "npd": "4",
+          "itemCode": "90E-551EF.0246-04",
+          "quantity": "4",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "90度弯头；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "法兰",
+          "npd": "4",
+          "itemCode": "FLG-561WBC0033-04",
+          "quantity": "4",
+          "description": "FLANGE,W.N.,A105N,B16.5,600#, RF,S-80",
+          "referenceAnswer": "法兰；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,600#, RF,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "法兰",
+          "npd": "2",
+          "itemCode": "FLG-561WBC0033-02",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,600#, RF,S-80",
+          "referenceAnswer": "法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,600#, RF,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "八字盲板",
+          "npd": "4",
+          "itemCode": "F8F-561FP.0070-04",
+          "quantity": "1",
+          "description": "FIGURE 8,CS,A516 GR.70,B16.48,600#,RF",
+          "referenceAnswer": "八字盲板；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FIGURE 8,CS,A516 GR.70,B16.48,600#,RF。 主要缩写：RF＝突面。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "垫片",
+          "npd": "4",
+          "itemCode": "GASD-574SD.0037-04",
+          "quantity": "4",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,600#, C.S. O.R. / SS316 I.R.,RF",
+          "referenceAnswer": "垫片；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,600#, C.S. O.R. / SS316 I.R.,RF。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 9,
+          "nameZh": "垫片",
+          "npd": "2",
+          "itemCode": "GASD-574SD.0037-02",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,600#, C.S. O.R. / SS316 I.R.,RF",
+          "referenceAnswer": "垫片；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,600#, C.S. O.R. / SS316 I.R.,RF。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 10,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "7/8",
+          "itemCode": "STU-572SC.0030-F150",
+          "quantity": "16",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 150mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格7/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量16，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 150mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 11,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "7/8",
+          "itemCode": "STU-572SC.0030-F185",
+          "quantity": "8",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 185mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格7/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量8，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 185mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 12,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SC.0030-C110",
+          "quantity": "16",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 110mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量16，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 110mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "盲法兰",
+          "npd": "4",
+          "itemCode": "FBL-561BBC0001-04",
+          "quantity": "2",
+          "description": "BLIND FLANGE,A105N,B16.5,600#,RF",
+          "referenceAnswer": "盲法兰；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,600#,RF。 主要缩写：RF＝突面。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "球阀",
+          "npd": "2",
+          "itemCode": "BAL-511BD.0067-02",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,600#,RF,TRUNNION BALL,TRIM:SS316 SEAT: RPTFE,LEVER",
+          "referenceAnswer": "球阀；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,600#,RF,TRUNNION BALL,TRIM:SS316 SEAT: RPTFE,LEVER。 主要缩写：RF＝突面；RB＝缩径；LEVER＝手柄操作；TRUNNION＝固定球。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "盲法兰",
+          "npd": "2",
+          "itemCode": "FBL-561BBC0001-02",
+          "quantity": "1",
+          "description": "BLIND FLANGE,A105N,B16.5,600#,RF",
+          "referenceAnswer": "盲法兰；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,600#,RF。 主要缩写：RF＝突面。"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "drawingNumber": "2-233-52-0063-LS-AAC_0",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "12",
+          "itemCode": "PIP-541SG.0340-12",
+          "quantity": "8.1 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-40",
+          "referenceAnswer": "管子；图示规格12英寸（螺柱项为螺纹直径，管件为NPS）；图示数量8.1 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-40。 主要缩写：SMLS＝无缝；B.E.＝坡口端；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "10",
+          "itemCode": "PIP-541SG.0340-10",
+          "quantity": "1.0 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-40",
+          "referenceAnswer": "管子；图示规格10英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1.0 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-40。 主要缩写：SMLS＝无缝；B.E.＝坡口端；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "异径三通",
+          "npd": "12X10",
+          "itemCode": "RTEE-551RF.2884-1210",
+          "quantity": "1",
+          "description": "REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40xS-40",
+          "referenceAnswer": "异径三通；图示规格12X10英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40xS-40。 主要缩写：SMLS＝无缝；B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "偏心异径管",
+          "npd": "12X6",
+          "itemCode": "ERE-551RF.2869-1206",
+          "quantity": "1",
+          "description": "ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40xS-40",
+          "referenceAnswer": "偏心异径管；图示规格12X6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40xS-40。 主要缩写：SMLS＝无缝；B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "对焊支管台",
+          "npd": "12X2",
+          "itemCode": "WOL-551WBA0036-1202",
+          "quantity": "2",
+          "description": "WELDOLET,A105N,MSS SP-97,B.W.,SOUR SERVICE.,S-40xS-160",
+          "referenceAnswer": "对焊支管台；图示规格12X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：WELDOLET,A105N,MSS SP-97,B.W.,SOUR SERVICE.,S-40xS-160。 主要缩写：B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "90度弯头",
+          "npd": "12",
+          "itemCode": "90E-551EF.1058-12",
+          "quantity": "4",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40",
+          "referenceAnswer": "90度弯头；图示规格12英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-40。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "法兰",
+          "npd": "12",
+          "itemCode": "FLG-561WBC0012-12",
+          "quantity": "2",
+          "description": "FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-40",
+          "referenceAnswer": "法兰；图示规格12英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "法兰",
+          "npd": "6",
+          "itemCode": "FLG-561WBC0012-06",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-40",
+          "referenceAnswer": "法兰；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,300#, RF,SOUR SERVICE.,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "垫片",
+          "npd": "12",
+          "itemCode": "GASB-574SD.0072-12",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF",
+          "referenceAnswer": "垫片；图示规格12英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "垫片",
+          "npd": "6",
+          "itemCode": "GASB-574SD.0072-06",
+          "quantity": "1",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF",
+          "referenceAnswer": "垫片；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,300#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "1.1/8",
+          "itemCode": "STU-572SG.0013-I205",
+          "quantity": "32",
+          "description": "STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,3 NUTS.,COATED WITH FLUOROCARBON POLYMER - 205mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格1.1/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量32，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,3 NUTS.,COATED WITH FLUOROCARBON POLYMER - 205mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 16,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "3/4",
+          "itemCode": "STU-572SG.0012-D130",
+          "quantity": "12",
+          "description": "STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 130mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格3/4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量12，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 130mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 17,
+          "nameZh": "球阀",
+          "npd": "12",
+          "itemCode": "BAGN-511BB.AANL-12",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,300#,RF,TRUNNION BALL,TRIM:SS316 SEAT: RPTFE,SOUR+LETHAL+PWHT,GEAR",
+          "referenceAnswer": "球阀；图示规格12英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,300#,RF,TRUNNION BALL,TRIM:SS316 SEAT: RPTFE,SOUR+LETHAL+PWHT,GEAR。 主要缩写：RF＝突面；RB＝缩径；SOUR＝含硫工况；GEAR＝齿轮操作；TRUNNION＝固定球。"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "drawingNumber": "2-233-52-0034-SM-AAC_0",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "4",
+          "itemCode": "PIP-541SG.0151-04",
+          "quantity": "0.3 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80",
+          "referenceAnswer": "管子；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.3 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "2",
+          "itemCode": "PIP-541SG.0191-02",
+          "quantity": "3.5 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-160",
+          "referenceAnswer": "管子；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量3.5 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-160。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "异径三通",
+          "npd": "4X2",
+          "itemCode": "RTEE-551RF.0780-0402",
+          "quantity": "1",
+          "description": "REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-80xS-160",
+          "referenceAnswer": "异径三通；图示规格4X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-80xS-160。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "90度弯头",
+          "npd": "4",
+          "itemCode": "90E-551EF.0246-04",
+          "quantity": "1",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "90度弯头；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "异径三通",
+          "npd": "2X1",
+          "itemCode": "RTEE-551RF.0781-0201",
+          "quantity": "1",
+          "description": "REDUCING TEE,A234 WPB,B16.9,SMLS,B.W., S-160xS-160",
+          "referenceAnswer": "异径三通；图示规格2X1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：REDUCING TEE,A234 WPB,B16.9,SMLS,B.W., S-160xS-160。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "同心异径管",
+          "npd": "2X1",
+          "itemCode": "CRE-551RF.0769-0201",
+          "quantity": "1",
+          "description": "CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W., S-160xS-160",
+          "referenceAnswer": "同心异径管；图示规格2X1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W., S-160xS-160。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "90度弯头",
+          "npd": "2",
+          "itemCode": "90E-551EF.0279-02",
+          "quantity": "4",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-160",
+          "referenceAnswer": "90度弯头；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-160。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "45度弯头",
+          "npd": "2",
+          "itemCode": "45E-551EF.0281-02",
+          "quantity": "1",
+          "description": "45 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-160",
+          "referenceAnswer": "45度弯头；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：45 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-160。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 9,
+          "nameZh": "法兰",
+          "npd": "4",
+          "itemCode": "FLG-561WBC0027-04",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-80",
+          "referenceAnswer": "法兰；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 10,
+          "nameZh": "法兰",
+          "npd": "1",
+          "itemCode": "FLG-561WBC0095-01",
+          "quantity": "2",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-160",
+          "referenceAnswer": "法兰；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-160。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 11,
+          "nameZh": "垫片",
+          "npd": "4",
+          "itemCode": "GASA-574SD.0070-04",
+          "quantity": "2",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 12,
+          "nameZh": "垫片",
+          "npd": "1",
+          "itemCode": "GASA-574SD.0070-01",
+          "quantity": "3",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量3，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "5/8",
+          "itemCode": "STU-572SC.0030-C95",
+          "quantity": "16",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2 NUTS,COATED WITH FLUOROCARBON POLYMER - 95mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格5/8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量16，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2 NUTS,COATED WITH FLUOROCARBON POLYMER - 95mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "1/2",
+          "itemCode": "STU-572SC.0030-B70",
+          "quantity": "12",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2 NUTS,COATED WITH FLUOROCARBON POLYMER - 70mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格1/2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量12，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2 NUTS,COATED WITH FLUOROCARBON POLYMER - 70mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "球阀",
+          "npd": "4",
+          "itemCode": "BAL-511BA.0148-04",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER",
+          "referenceAnswer": "球阀；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,RB,150#,RF,FLOATING BALL,TRIM:SS316 SEAT: RPTFE,LEVER。 主要缩写：RF＝突面；RB＝缩径；LEVER＝手柄操作；FLOATING＝浮动球。"
+        },
+        {
+          "itemNo": 16,
+          "nameZh": "盲法兰",
+          "npd": "1",
+          "itemCode": "FBL-561BBC0004-01",
+          "quantity": "1",
+          "description": "BLIND FLANGE,A105N,B16.5,150#,RF",
+          "referenceAnswer": "盲法兰；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,150#,RF。 主要缩写：RF＝突面。"
+        },
+        {
+          "itemNo": 17,
+          "nameZh": "截止阀",
+          "npd": "1",
+          "itemCode": "233-GLV-0074",
+          "quantity": "1",
+          "description": "GLOBE VALVE,A105N,API 602,B16.34,BOLTED BONNET,150#,RF,SWIVEL PLUG DISC TYPE,O.S. & Y.,SS316+HF,HANDWHEEL (RESTRICTED CV VALUE 8)",
+          "referenceAnswer": "截止阀；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GLOBE VALVE,A105N,API 602,B16.34,BOLTED BONNET,150#,RF,SWIVEL PLUG DISC TYPE,O.S. & Y.,SS316+HF,HANDWHEEL (RESTRICTED CV VALUE 8)。 主要缩写：RF＝突面；HANDWHEEL＝手轮操作。"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "drawingNumber": "4-262-52-0520-CWR-UNB",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "4",
+          "itemCode": "PIP-541SG.0150-04",
+          "quantity": "0.2 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-40",
+          "referenceAnswer": "管子；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.2 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-40。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "1",
+          "itemCode": "PIP-541SG.0151-01",
+          "quantity": "9.7 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80",
+          "referenceAnswer": "管子；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量9.7 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "同心异径管",
+          "npd": "4X2",
+          "itemCode": "CRE-551RF.0714-0402",
+          "quantity": "1",
+          "description": "CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-40xS-80",
+          "referenceAnswer": "同心异径管；图示规格4X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-40xS-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "同心异径管",
+          "npd": "2X1",
+          "itemCode": "CRE-551RF.0717-0201",
+          "quantity": "1",
+          "description": "CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80",
+          "referenceAnswer": "同心异径管；图示规格2X1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "等径三通",
+          "npd": "1X1",
+          "itemCode": "ETEE-551EF.0254-01",
+          "quantity": "1",
+          "description": "EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "等径三通；图示规格1X1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "90度弯头",
+          "npd": "1",
+          "itemCode": "90E-551EF.0246-01",
+          "quantity": "4",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "90度弯头；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "45度弯头",
+          "npd": "1",
+          "itemCode": "45E-551EF.0258-01",
+          "quantity": "1",
+          "description": "45 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "45度弯头；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：45 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "法兰",
+          "npd": "4",
+          "itemCode": "FLG-561WBC0026-04",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-40",
+          "referenceAnswer": "法兰；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-40。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 9,
+          "nameZh": "法兰",
+          "npd": "1",
+          "itemCode": "FLG-561WBC0027-01",
+          "quantity": "4",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,S-80",
+          "referenceAnswer": "法兰；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面。"
+        },
+        {
+          "itemNo": 11,
+          "nameZh": "八字盲板",
+          "npd": "1",
+          "itemCode": "F8F-561FP.0031-01",
+          "quantity": "1",
+          "description": "FIGURE 8,CS,A516 GR.70,B16.48,150#,RF",
+          "referenceAnswer": "八字盲板；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FIGURE 8,CS,A516 GR.70,B16.48,150#,RF。 主要缩写：RF＝突面。"
+        },
+        {
+          "itemNo": 12,
+          "nameZh": "垫片",
+          "npd": "1",
+          "itemCode": "GASA-574SD.0070-01",
+          "quantity": "5",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量5，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "1/2",
+          "itemCode": "STU-572SC.0030-B70",
+          "quantity": "12",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 70mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格1/2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量12，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 70mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "1/2",
+          "itemCode": "STU-572SC.0030-B85",
+          "quantity": "4",
+          "description": "STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 85mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格1/2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7,A194 GR.2H,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 85mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "闸阀",
+          "npd": "1",
+          "itemCode": "GAT-512GA.0128-01",
+          "quantity": "1",
+          "description": "GATE VALVE,A105N,API 602,B16.34,BOLTED BONNET,150#,RF,SOLID WEDGE,O.S. & Y.,13CR+HF,HANDWHEEL",
+          "referenceAnswer": "闸阀；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GATE VALVE,A105N,API 602,B16.34,BOLTED BONNET,150#,RF,SOLID WEDGE,O.S. & Y.,13CR+HF,HANDWHEEL。 主要缩写：RF＝突面；HANDWHEEL＝手轮操作。"
+        },
+        {
+          "itemNo": 16,
+          "nameZh": "盲法兰",
+          "npd": "1",
+          "itemCode": "FBL-561BBC0004-01",
+          "quantity": "1",
+          "description": "BLIND FLANGE,A105N,B16.5,150#,RF",
+          "referenceAnswer": "盲法兰；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,150#,RF。 主要缩写：RF＝突面。"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "drawingNumber": "1-22-52-1004-FL-REW",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "8",
+          "itemCode": "PIP-541SG.0339-08",
+          "quantity": "9.9 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-30",
+          "referenceAnswer": "管子；图示规格8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量9.9 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-30。 主要缩写：SMLS＝无缝；B.E.＝坡口端；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "6",
+          "itemCode": "PIP-541SG.0340-06",
+          "quantity": "0.4 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-40",
+          "referenceAnswer": "管子；图示规格6英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.4 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,SOUR SERVICE.,B.E.,S-40。 主要缩写：SMLS＝无缝；B.E.＝坡口端；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "等径三通",
+          "npd": "8X8",
+          "itemCode": "ETEE-551EF.1070-08",
+          "quantity": "1",
+          "description": "EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-30",
+          "referenceAnswer": "等径三通；图示规格8X8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-30。 主要缩写：SMLS＝无缝；B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "偏心异径管",
+          "npd": "8X4",
+          "itemCode": "ERE-551RF.2807-0804",
+          "quantity": "1",
+          "description": "ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-30xS-80",
+          "referenceAnswer": "偏心异径管；图示规格8X4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：ECCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,SOUR SERVICE.,S-30xS-80。 主要缩写：SMLS＝无缝；B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "对焊支管台",
+          "npd": "8X2",
+          "itemCode": "WOL-551WBA0034-0802",
+          "quantity": "3",
+          "description": "WELDOLET,A105N,MSS SP-97,B.W.,SOUR SERVICE.,S-30xS-160",
+          "referenceAnswer": "对焊支管台；图示规格8X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量3，单位件/组（按材料表数量栏）。完整技术要求：WELDOLET,A105N,MSS SP-97,B.W.,SOUR SERVICE.,S-30xS-160。 主要缩写：B.W.＝对焊；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "90度弯头",
+          "npd": "8",
+          "itemCode": "90E-551EF.1057-08",
+          "quantity": "3",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-30",
+          "referenceAnswer": "90度弯头；图示规格8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量3，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,SOUR SERVICE.,S-30。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "法兰",
+          "npd": "8",
+          "itemCode": "FLG-561WBC0005-08",
+          "quantity": "3",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,SOUR SERVICE.,S-30",
+          "referenceAnswer": "法兰；图示规格8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量3，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,SOUR SERVICE.,S-30。 主要缩写：W.N.＝带颈对焊；RF＝突面；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "法兰",
+          "npd": "4",
+          "itemCode": "FLG-561WBC0007-04",
+          "quantity": "1",
+          "description": "FLANGE,W.N.,A105N,B16.5,150#, RF,SOUR SERVICE.,S-80",
+          "referenceAnswer": "法兰；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,W.N.,A105N,B16.5,150#, RF,SOUR SERVICE.,S-80。 主要缩写：W.N.＝带颈对焊；RF＝突面；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 12,
+          "nameZh": "垫片",
+          "npd": "8",
+          "itemCode": "GASA-574SD.0071-08",
+          "quantity": "3",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量3，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "垫片",
+          "npd": "4",
+          "itemCode": "GASA-574SD.0071-04",
+          "quantity": "1",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,SOUR SERVICE,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环；SOUR＝含硫工况。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "3/4",
+          "itemCode": "STU-572SG.0012-D110",
+          "quantity": "24",
+          "description": "STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 110mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格3/4英寸（螺柱项为螺纹直径，管件为NPS）；图示数量24，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B7M,A194 GR.2HM,B18.2.1,B18.2.2,2 NUTS,COATED WITH FLUOROCARBON POLYMER - 110mm LENGTH。 主要缩写：NUTS＝螺母；FLUOROCARBON＝氟碳涂层。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "球阀",
+          "npd": "8",
+          "itemCode": "BAGFP-511BA.0230-08",
+          "quantity": "1",
+          "description": "BALL VALVE,A216 WCB,API STD 6D,B16.34,FB,150#,RF,TRUNNION BALL,TRIM:SS316 SEAT: RPTFE,SOUR + LETHAL,GEAR",
+          "referenceAnswer": "球阀；图示规格8英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BALL VALVE,A216 WCB,API STD 6D,B16.34,FB,150#,RF,TRUNNION BALL,TRIM:SS316 SEAT: RPTFE,SOUR + LETHAL,GEAR。 主要缩写：RF＝突面；FB＝全通径；SOUR＝含硫工况；GEAR＝齿轮操作；TRUNNION＝固定球。"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "drawingNumber": "4-277-52-0002-STL-RNJ",
+      "items": [
+        {
+          "itemNo": 1,
+          "nameZh": "管子",
+          "npd": "2",
+          "itemCode": "PIP-541SG.0151-02",
+          "quantity": "9.8 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80",
+          "referenceAnswer": "管子；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量9.8 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,B.E.,S-80。 主要缩写：SMLS＝无缝；B.E.＝坡口端。"
+        },
+        {
+          "itemNo": 2,
+          "nameZh": "管子",
+          "npd": "1",
+          "itemCode": "PIP-541SG.0152-01",
+          "quantity": "0.2 M",
+          "description": "PIPE,A106 GR. B,SMLS,B36.10M,P.E.,S-80",
+          "referenceAnswer": "管子；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量0.2 M，单位m（长度）。完整技术要求：PIPE,A106 GR. B,SMLS,B36.10M,P.E.,S-80。 主要缩写：SMLS＝无缝。"
+        },
+        {
+          "itemNo": 3,
+          "nameZh": "等径三通",
+          "npd": "2X2",
+          "itemCode": "ETEE-551EF.0254-02",
+          "quantity": "1",
+          "description": "EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "等径三通；图示规格2X2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：EQUAL TEE,A234 WPB,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 4,
+          "nameZh": "异径三通",
+          "npd": "2X1",
+          "itemCode": "RTEE-551RF.0731-0201",
+          "quantity": "2",
+          "description": "REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80",
+          "referenceAnswer": "异径三通；图示规格2X1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量2，单位件/组（按材料表数量栏）。完整技术要求：REDUCING TEE,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 5,
+          "nameZh": "同心异径管",
+          "npd": "2X1",
+          "itemCode": "CRE-551RF.0717-0201",
+          "quantity": "1",
+          "description": "CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80",
+          "referenceAnswer": "同心异径管；图示规格2X1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：CONCENTRIC REDUCER,A234 WPB,B16.9,SMLS,B.W.,S-80xS-80。 主要缩写：SMLS＝无缝；B.W.＝对焊。"
+        },
+        {
+          "itemNo": 6,
+          "nameZh": "90度弯头",
+          "npd": "2",
+          "itemCode": "90E-551EF.0246-02",
+          "quantity": "4",
+          "description": "90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80",
+          "referenceAnswer": "90度弯头；图示规格2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：90 DEG ELBOW,A234 WPB, LR,B16.9,SMLS,B.W.,S-80。 主要缩写：SMLS＝无缝；B.W.＝对焊；LR＝长半径。"
+        },
+        {
+          "itemNo": 7,
+          "nameZh": "法兰",
+          "npd": "1",
+          "itemCode": "FLG-561NBC0003-01",
+          "quantity": "1",
+          "description": "FLANGE,S.W.,A105N,B16.5,150#, RF",
+          "referenceAnswer": "法兰；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：FLANGE,S.W.,A105N,B16.5,150#, RF。 主要缩写：RF＝突面。"
+        },
+        {
+          "itemNo": 8,
+          "nameZh": "闸阀",
+          "npd": "1",
+          "itemCode": "GAT-512GQ.0347-01",
+          "quantity": "1",
+          "description": "GATE VALVE,A105N,API 602,B16.34,BOLTED BONNET,800#,S.W.,SOLID WEDGE,O.S. & Y.,13CR+HF,HANDWHEEL",
+          "referenceAnswer": "闸阀；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GATE VALVE,A105N,API 602,B16.34,BOLTED BONNET,800#,S.W.,SOLID WEDGE,O.S. & Y.,13CR+HF,HANDWHEEL。 主要缩写：HANDWHEEL＝手轮操作。"
+        },
+        {
+          "itemNo": 11,
+          "nameZh": "短管",
+          "npd": "1",
+          "itemCode": "NIG-551NC.0200-01",
+          "quantity": "1",
+          "description": "PIPE NIPPLE,L=100MM,A106 GR.B,B36.10M,P.O.E. X T.O.E.,S-160",
+          "referenceAnswer": "短管；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：PIPE NIPPLE,L=100MM,A106 GR.B,B36.10M,P.O.E. X T.O.E.,S-160。"
+        },
+        {
+          "itemNo": 12,
+          "nameZh": "管帽",
+          "npd": "1",
+          "itemCode": "CAPTH-551HBA0021-01",
+          "quantity": "1",
+          "description": "CAP,A105N,B16.11,THDD,3000#",
+          "referenceAnswer": "管帽；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：CAP,A105N,B16.11,THDD,3000#。 主要缩写：THDD＝螺纹连接。"
+        },
+        {
+          "itemNo": 13,
+          "nameZh": "垫片",
+          "npd": "1",
+          "itemCode": "GASA-574SD.0070-01",
+          "quantity": "1",
+          "description": "GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS",
+          "referenceAnswer": "垫片；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：GASKET,SPW SS316/GRAPHITE,B16.20,B16.5., 4.5 MM,150#, C.S. O.R. / SS316 I.R.,RF,LOW STRESS。 主要缩写：RF＝突面；SPW＝缠绕式；SS316/GRAPHITE＝316不锈钢/石墨；C.S. O.R.＝碳钢外环；SS316 I.R.＝316不锈钢内环。"
+        },
+        {
+          "itemNo": 14,
+          "nameZh": "双头螺柱及配套螺母",
+          "npd": "1/2",
+          "itemCode": "STU-572SJ.0013-B70",
+          "quantity": "4",
+          "description": "STUD BOLTS,A193 GR.B16,A194 GR.7,B18.2.1,B18.2.2,2 NUTS,WITH SUITABLE COATINGS FOR TEMP 200 DEG C AND ABOVE - 70mm LENGTH",
+          "referenceAnswer": "双头螺柱及配套螺母；图示规格1/2英寸（螺柱项为螺纹直径，管件为NPS）；图示数量4，单位件/组（按材料表数量栏）。完整技术要求：STUD BOLTS,A193 GR.B16,A194 GR.7,B18.2.1,B18.2.2,2 NUTS,WITH SUITABLE COATINGS FOR TEMP 200 DEG C AND ABOVE - 70mm LENGTH。 主要缩写：NUTS＝螺母。"
+        },
+        {
+          "itemNo": 15,
+          "nameZh": "盲法兰",
+          "npd": "1",
+          "itemCode": "FBL-561BBC0004-01",
+          "quantity": "1",
+          "description": "BLIND FLANGE,A105N,B16.5,150#,RF",
+          "referenceAnswer": "盲法兰；图示规格1英寸（螺柱项为螺纹直径，管件为NPS）；图示数量1，单位件/组（按材料表数量栏）。完整技术要求：BLIND FLANGE,A105N,B16.5,150#,RF。 主要缩写：RF＝突面。"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@ const key = `pipe-exam.draft.${props.attemptId}.${props.question.id}`
 let draft
 try { draft = JSON.parse(sessionStorage.getItem(key) || 'null') } catch { /* use saved answer */ }
 const value = ref({ response: '', ...(draft || props.answer || {}) })
+if (props.question.asset.randomSelection || (!props.question.asset.manualSelection && props.question.asset.views?.length === 1)) value.value.drawingRef = props.question.asset.views[0].drawingRef
 const drawingUrl = computed(() => props.question.asset.views?.find(v => v.drawingRef === value.value.drawingRef)?.url || '')
 function selectDrawing(view) { value.value.drawingRef = view.drawingRef; change() }
 function change() { sessionStorage.setItem(key,JSON.stringify(value.value)); emit('draft',{...value.value}) }

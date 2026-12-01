@@ -5,6 +5,11 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { loadJsonAsset } from './model/loadJson.js'
 const props = defineProps({ asset:Object, styles:Object, targets:Array, pipelines:Array, focusedPipeline:String, focusedId:String, mode:String, assignments:Array, day:Number, crew:Number })
 const emit=defineEmits(['line','weld'])
+defineExpose({ snapshot() {
+  if (loading.value || failed.value || !renderer || !lines) return null
+  whole(); controls.update(); renderer.render(scene,camera)
+  return renderer.domElement.toDataURL('image/png')
+}, snapshotFailed: () => failed.value })
 const host=ref(null), loading=ref(true), failed=ref(false), pan=ref(false), fullscreen=ref(false)
 let renderer,scene,camera,controls,observer,frame,lines,geometry,data,transform,scale,ringRoot,ringMesh
 let dirty=true, disposed=false, start=null, lineStyleKey=''

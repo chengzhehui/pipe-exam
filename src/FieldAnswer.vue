@@ -11,7 +11,7 @@ watch(() => props.answer, () => { sessionStorage.removeItem(key) })
 </script>
 <template>
   <div class="field-answer">
-    <p v-if="question.points > 0" class="small-note">本题各项均正确得 5 分；数量填整数；长度及角度按题干精度作答。<br />All fields must be correct for 5 points. Use whole-number counts; follow the stated precision for lengths and angles.</p>
+    <p v-if="question.id === 'EC-EXAMINER' && question.referenceVariant" class="small-note">请分别填写本题规格的两种弯头高度，单位为mm。填写后自动保存。<br>Enter both elbow heights for the size shown, in mm. Your response saves automatically.</p>
     <p v-else-if="question.id === 'EC-EXAMINER'" class="small-note">请选择考官指定的规格，分别填写两种弯头高度，单位为mm。填写后自动保存。<br>Select the size specified by the examiner and enter both elbow heights in mm. Your response saves automatically.</p>
     <p v-else class="small-note">请填写高度数值，单位为mm，填写后自动保存。<br>Enter the height in mm. Your response saves automatically.</p>
     <label v-for="field in question.fields" :key="field.key" class="answer-field">

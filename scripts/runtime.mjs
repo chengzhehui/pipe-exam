@@ -13,8 +13,9 @@ export function supportedNode(version=process.versions.node) {
 export function assertNode() {
   if (!supportedNode()) throw new Error('需要 Node.js 20.19+ 或 22.12+ / Requires Node.js ^20.19.0 or >=22.12.0')
 }
-export function apiNodeArgs({root=appRoot}={}) {
+export function apiNodeArgs({root=appRoot,env=process.env}={}) {
   const args=[]
+  if((env.HTTP_PROXY || env.HTTPS_PROXY) && process.allowedNodeEnvironmentFlags.has('--use-env-proxy'))args.push('--use-env-proxy')
   const envFile=join(root,'.env.local')
   if (existsSync(envFile))args.push(`--env-file=${envFile}`)
   return [...args,join(root,'server/index.mjs')]

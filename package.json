@@ -4,6 +4,9 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "sync:export": "node scripts/sync-runtime.mjs export",
+    "sync:import": "node scripts/sync-runtime.mjs import",
+    "sync:status": "node scripts/sync-runtime.mjs status",
     "dev": "node scripts/dev.mjs",
     "dev:web": "vite --host 0.0.0.0",
     "dev:api": "node scripts/start-api.mjs",
@@ -17,10 +20,14 @@
     "assets:pid": "node scripts/run-python.mjs tools/prepare_pid_atlas.py",
     "assets:isometrics": "node scripts/run-python.mjs tools/prepare_hatched_iso_atlas.py",
     "assets:check": "node scripts/clean-unused-assets.mjs",
-    "assets:models": "node scripts/run-python.mjs tools/prepare_model_screenshot_atlas.py"
+    "assets:models": "node scripts/run-python.mjs tools/prepare_model_screenshot_atlas.py",
+    "assets:rivet": "node scripts/run-python.mjs tools/prepare_rivet_assets.py",
+    "docs:review": "node scripts/run-python.mjs tools/build_review_document.py"
   },
   "dependencies": {
     "3d-tiles-renderer": "^0.4.24",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.59.1",
     "three": "^0.183.2",
     "vue": "^3.5.30"
   },

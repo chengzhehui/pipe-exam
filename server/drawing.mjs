@@ -1,10 +1,10 @@
 import { randomInt } from 'node:crypto'
 import { questionPoints } from '../src/examRules.js'
 import { onsiteDrawingPrompts } from './onsite-drawing.mjs'
-import { examinerElbowQuestion } from './elbow-questions.mjs'
+import { randomElbowQuestion } from './elbow-questions.mjs'
 
 export function drawingQuestions() {
-  return [...onsiteDrawingPrompts(), examinerElbowQuestion()]
+  return [...onsiteDrawingPrompts(), randomElbowQuestion(randomInt)]
 }
 export const drawingCategories = ['支架材料 / Supports', '平面走向 / Plan routing', '阴影走向 / Hatched isometrics', '弯头计算 / Elbow calculations', '英文材料表 / English BOM', 'PID流程 / P&ID process flow']
 export function selectDrawingQuestions(pool = drawingQuestions(), choose = randomInt) {

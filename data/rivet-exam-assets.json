@@ -1,0 +1,113 @@
+{
+  "sourceFile": "铆工考试内容结构和储罐.doc",
+  "sourceSha256": "27d0fa2e0f918073b57032286c980eed8287319109cfd5e40bf56e86f8b5657a",
+  "theory": [
+    {
+      "url": "/rivet-assets/theory-1-3d42a5ebd3.webp",
+      "label": {
+        "zh": "文档图1",
+        "en": "Document figure 1"
+      },
+      "drawingRef": "文档图1 / Document figure 1",
+      "width": 1008,
+      "height": 315,
+      "source": "word/media/image1.png",
+      "sourceSha256": "49630102b4d9c46b2693f357a429d7226362fe54eda3e7e4a45bf1dc0e9dfd60",
+      "imageSha256": "3d42a5ebd3119d9c8d56d867e968ec891ce27da7d013f81110acede72496d41f"
+    },
+    {
+      "url": "/rivet-assets/theory-2-497bce9b17.webp",
+      "label": {
+        "zh": "文档图2",
+        "en": "Document figure 2"
+      },
+      "drawingRef": "文档图2 / Document figure 2",
+      "width": 1239,
+      "height": 702,
+      "source": "word/media/image2.png",
+      "sourceSha256": "068f45236808cc6d4b02465ebedcd3d5054c03c72bf93c52c44a0de41ea3a2b9",
+      "imageSha256": "497bce9b17cc22cf84d6a7237b035f6c3b3e2aaa72a19f02bc3bc915cfc4d34a"
+    },
+    {
+      "url": "/rivet-assets/theory-3-bc46f54f40.webp",
+      "label": {
+        "zh": "文档图3",
+        "en": "Document figure 3"
+      },
+      "drawingRef": "文档图3 / Document figure 3",
+      "width": 1644,
+      "height": 489,
+      "source": "word/media/image3.png",
+      "sourceSha256": "cca84c764740cde124f71170b78c7ee327d466a54143a722df26013a68b1be7d",
+      "imageSha256": "bc46f54f405986d992f387da23cab761e46a14df417851dab1972bb3d2f09151"
+    },
+    {
+      "url": "/rivet-assets/theory-4-e43fc2a4d1.webp",
+      "label": {
+        "zh": "文档图4",
+        "en": "Document figure 4"
+      },
+      "drawingRef": "文档图4 / Document figure 4",
+      "width": 1656,
+      "height": 330,
+      "source": "word/media/image4.png",
+      "sourceSha256": "9809af4b6c1f1581c8040e31929e6f10572214d946b0700e8aee10e9daebb575",
+      "imageSha256": "e43fc2a4d16e389bafd08a212e326f688a77c3884ca08cae14d4410c4b6415b7"
+    },
+    {
+      "url": "/rivet-assets/theory-5-08d602ae00.webp",
+      "label": {
+        "zh": "文档图5",
+        "en": "Document figure 5"
+      },
+      "drawingRef": "文档图5 / Document figure 5",
+      "width": 1119,
+      "height": 585,
+      "source": "word/media/image5.png",
+      "sourceSha256": "3b98ccded880898df775094c07258546cb8738bf13a02207f0cc28cafb967abb",
+      "imageSha256": "08d602ae00a44f08ee80e5adac2c71019a5281cd83c753ecc3e6927a76b77612"
+    }
+  ],
+  "practical": [
+    {
+      "url": "/rivet-assets/practical-drain-f244d5a76c.webp",
+      "label": {
+        "zh": "实操图1（带放水管排污孔详图）",
+        "en": "Practical figure 1 (drain cleanout detail)"
+      },
+      "drawingRef": "实操图1（带放水管排污孔详图） / Practical figure 1 (drain cleanout detail)",
+      "width": 3600,
+      "height": 2543,
+      "source": "SD19EQ5902A0 带放水管排污孔(DN50~DN200)(不锈钢系列).pdf",
+      "sourceSha256": "d98df0364f988946989a75ba003a23a74f536ab4b939ef5d5e546607dbe20614",
+      "imageSha256": "f244d5a76cf1398b8d527baaa96315eb79838ba4d0e98c8f8a6d44ba99003f47",
+      "pdfUrl": "/rivet-assets/SD19EQ5902A0.pdf"
+    },
+    {
+      "url": "/rivet-assets/practical-2-f6cf54f332.webp",
+      "label": {
+        "zh": "实操图2",
+        "en": "Practical figure 2"
+      },
+      "drawingRef": "实操图2 / Practical figure 2",
+      "width": 1734,
+      "height": 810,
+      "source": "2.png",
+      "sourceSha256": "8f56a387839b36efde45dabb5a8e6f8418e9727bfdca7551e3b5a5220a73cdca",
+      "imageSha256": "f6cf54f33203dc688eb160b6f5bc4a3942511afeb80042afc694b5daca9f1477"
+    },
+    {
+      "url": "/rivet-assets/practical-3-6801fde966.webp",
+      "label": {
+        "zh": "实操图3",
+        "en": "Practical figure 3"
+      },
+      "drawingRef": "实操图3 / Practical figure 3",
+      "width": 1101,
+      "height": 465,
+      "source": "3.png",
+      "sourceSha256": "3083458c47b641cb319b19d61176158335e88df074a257c6b3c7349c4db40e89",
+      "imageSha256": "6801fde9665f9fab2b9f87a0d209398a6bafbffcc22a26f072b8710fd4b571be"
+    }
+  ]
+}

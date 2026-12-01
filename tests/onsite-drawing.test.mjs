@@ -6,7 +6,7 @@ import { normalizeFields } from '../server/drawing.mjs'
 import { normalizeOnsiteAnswer } from '../server/onsite-drawing.mjs'
 import { answerComplete } from '../src/answerStatus.js'
 
-test('examiner-specified elbow records a valid size and both heights without scoring; legacy dimensions remain intact',()=>{
+test('random-size elbow records both heights without grading; legacy dimensions remain intact',()=>{
  const bank=drawingQuestions(),onsite=bank.filter(q=>q.type==='onsite'),elbows=elbowQuestions()
  assert.equal(onsite.length,5);assert.equal(elbows.length,40)
  assert.equal(new Set(elbows.map(q=>q.dn)).size,20)
@@ -27,13 +27,13 @@ test('examiner-specified elbow records a valid size and both heights without sco
   assert.equal(selected.filter(q=>q.category==='弯头计算 / Elbow calculations').length,1)
  }
  const elbow=bank.find(q=>q.id==='EC-EXAMINER')
- assert.deepEqual(elbow.fields.map(f=>f.key),['dn','height90','height45'])
- assert.deepEqual(elbow.fields[0].options.map(o=>o.value),['DN100','DN150','DN200','DN250','DN300','DN350','DN400'])
- const response=normalizeFields(elbow,{dn:'DN250',height90:'381',height45:'159'})
- assert.deepEqual(response,{dn:'DN250',height90:381,height45:159})
+ assert.deepEqual(elbow.fields.map(f=>f.key),['height90','height45'])
+ assert.ok([100,150,200,250,300,350,400].includes(elbow.dn))
+ const response=normalizeFields(elbow,{height90:'381',height45:'159'})
+ assert.deepEqual(response,{height90:381,height45:159})
  assert.ok(answerComplete(elbow,response))
- assert.equal(answerComplete(elbow,{dn:'DN250',height90:381}),false)
- assert.throws(()=>normalizeFields(elbow,{dn:'DN50',height90:76,height45:35}),/Invalid answer option/)
+ assert.equal(answerComplete(elbow,{height90:381}),false)
+ assert.throws(()=>normalizeFields(elbow,{dn:'DN50',height90:76,height45:35}),/Invalid answer field/)
  assert.deepEqual(normalizeFields(elbow,{height90:'381'},true),{height90:381})
  assert.equal(earnedPoints(elbow,response),0)
  const q=onsite[0]

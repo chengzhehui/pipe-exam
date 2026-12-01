@@ -1,0 +1,38 @@
+{
+  "enabled": true,
+  "timeZone": "Asia/Shanghai",
+  "valueFormats": { "main.needsReview": "yes_no" },
+  "schemaCode": "D148357sme07c4f0e74e44d23b2f8d59c571a7ece",
+  "main": {
+    "examId": "F0000003",
+    "name": "F0000001",
+    "examType": "F0000012",
+    "score": "F0000002",
+    "total": "F0000013",
+    "questionCount": "F0000014",
+    "submittedAt": "F0000016",
+    "gradedAt": "F0000015",
+    "gradeStatus": "F0000017",
+    "model": "F0000018",
+    "referenceVersion": "F0000019",
+    "needsReview": "F0000020"
+  },
+  "child": {
+    "control": "D14835780b7e72235fa4dedacc9856b3512c27c",
+    "fields": {
+      "number": "F0000021",
+      "questionId": "F0000005",
+      "module": "F0000004",
+      "question": "F0000022",
+      "reference": "F0000032",
+      "maxScore": "F0000024",
+      "answer": "F0000025",
+      "score": "F0000026",
+      "explanation": "F0000027",
+      "criteria": "F0000028",
+      "needsReview": "F0000029",
+      "reviewReason": "F0000030",
+      "referenceAnswer": "F0000031"
+    }
+  }
+}

@@ -21,7 +21,7 @@ export default defineConfig({
     host: devHost,
     port: ports.web,
     strictPort: true,
-    fs: { deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/data/**', '**/server/**', '**/tools/**', '**/*.xlsx'] },
+    fs: { deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/data/**', '**/server/**', '**/tools/**', '**/docs/**', '**/*.xlsx'] },
     // String shorthand defaults to changeOrigin:true in Vite. Preserve the browser's
     // Host so the API can compare it with Origin for localhost and LAN requests.
     proxy: { '/api': { target: `http://127.0.0.1:${ports.api}`, changeOrigin: false } },

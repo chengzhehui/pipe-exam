@@ -4,6 +4,10 @@ dist/
 .env.*
 !.env.example
 data/runtime/
+# Encrypted runtime snapshots are tracked; never commit the decryption key.
+.exam-sync.key
+*.exam-sync.key
+sync-data/*.tmp
 *.log
 __pycache__/
 *.py[cod]
@@ -11,3 +15,4 @@ __pycache__/
 Thumbs.db
 # Oversized source PDF; the selected pages in public/hatched-iso-atlas are included.
 /docs/ISO-2.pdf
+/docs/api.txt

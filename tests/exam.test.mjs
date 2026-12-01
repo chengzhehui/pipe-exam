@@ -32,6 +32,12 @@ test('all 16 responses save locally, survive restart and never call an external 
   assert.equal(created.status,201)
   const attempt=created.data,id=attempt.id,questions=attempt.questions
   assert.equal(questions.length,16)
+  assert.equal(attempt.examType,'pipe')
+  for(const q of questions.filter(q=>q.asset.type==='drawing-pages')) {
+   assert.equal(q.asset.views.length,1);assert.equal(q.asset.manualSelection,false)
+   assert.equal(q.asset.randomSelection,true);assert.equal(q.asset.url,q.asset.views[0].url)
+  }
+  assert.equal(new Set(questions.slice(7,10).map(q=>q.asset.url)).size,3)
   assert.equal(new Set(questions.map(q=>q.id)).size,16)
   assert.equal(questions[5].id,'EC-EXAMINER');assert.equal(questions[6].id,'OS-B1')
   assert.deepEqual(questions.slice(10,13).map(q=>q.id),['OS-S1','OS-P1','OS-I1'])
@@ -40,31 +46,32 @@ test('all 16 responses save locally, survive restart and never call an external 
   assert.ok(questions.every(q=>!('answer' in q) && !('explanation' in q)))
   const drafts={}
   for(const q of questions){
-   drafts[q.id]=q.type==='fields'?{dn:'DN250',height90:382,height45:159}:q.type==='onsite'?{drawingRef:q.asset.views.at(-1).drawingRef,response:'现场作答记录 / Drawing response'}:q.type==='text'?{response:'请写在答卷上 / Written response',...(q.asset.views?{drawingRef:q.asset.views[{7:0,8:4,9:9}[q.standardItem]].drawingRef}:{})}:q.module==='prefab'?{choices:{[q.targets[0].id]:'S'},reason:'预制划分依据 / Prefabrication reason'}:{crews:3,fitters:2,welders:2,helpers:2,hours:8,assemblyRate:'',weldRate:'',durationDays:'',cranes:[],craneUnknown:false,craneReason:'',reason:'先主线后支线 / Main lines first',idleDays:[],assignments:[]}
+   drafts[q.id]=q.type==='fields'?{height90:382,height45:159}:q.type==='onsite'?{drawingRef:'client cannot replace the assigned drawing',response:'现场作答记录 / Drawing response'}:q.type==='text'?{response:'请写在答卷上 / Written response',...(q.asset.views?{drawingRef:q.asset.views[0].drawingRef}:{})}:q.module==='prefab'?{choices:{[q.targets[0].id]:'S'},reason:'预制划分依据 / Prefabrication reason'}:{crews:3,fitters:2,welders:2,helpers:2,hours:8,assemblyRate:'',weldRate:'',durationDays:'',cranes:[],craneUnknown:false,craneReason:'',reason:'先主线后支线 / Main lines first',idleDays:[],assignments:[]}
   }
-  const put=await api(`/api/attempts/${id}/answers`,'PUT',{questionId:'OS-S1',answer:drafts['OS-S1'],draft:true})
-  assert.equal(put.status,200)
-  assert.equal((await api(`/api/attempts/${id}/answers`,'PUT',{questionId:'OS-S1',answer:{response:''},draft:true})).status,200)
-  assert.equal((await api(`/api/attempts/${id}`)).data.answers['OS-S1'].response,'')
-  assert.equal((await api(`/api/attempts/${id}/submit`,'POST',{drafts:{'EC-EXAMINER':{height90:true}}})).status,400)
-  assert.equal((await api(`/api/attempts/${id}`)).data.status,'in_progress')
-  const submitted=await api(`/api/attempts/${id}/submit`,'POST',{drafts})
+  assert.equal((await api(`/api/attempts/${id}/answers`,'PUT',{questionId:'OS-S1',answer:drafts['OS-S1'],draft:true})).status,400)
+  assert.equal((await api(`/api/attempts/${id}/submit`,'POST',{drafts:{}})).status,400)
+  for(const q of questions.slice(0,-1)) {
+    const advanced=await api(`/api/attempts/${id}/next`,'POST',{questionId:q.id,answer:drafts[q.id]})
+    assert.equal(advanced.status,200)
+  }
+  const submitted=await api(`/api/attempts/${id}/submit`,'POST',{drafts:{[questions.at(-1).id]:drafts[questions.at(-1).id]}})
   assert.equal(submitted.status,200);assert.equal(submitted.data.storageStatus,'saved')
   for(const key of ['score','total','moduleScores','details','syncStatus','h3ResultId'])assert.ok(!(key in submitted.data))
   assert.equal(submitted.data.answers['EC-EXAMINER'].height90,382)
-  assert.match(submitted.data.answers['OS-I1'].drawingRef,/491/)
-  assert.match(submitted.data.answers['OS-PID1'].drawingRef,/PS07-48/)
+  for(const q of questions.filter(q=>q.asset.randomSelection))assert.equal(submitted.data.answers[q.id].drawingRef,q.asset.views[0].drawingRef)
   const stored=JSON.parse(readFileSync(join(attemptDir,id+'.json'),'utf8'))
   assert.equal(stored.questions.length,16);assert.equal(Object.keys(stored.answers).length,16)
+  assert.equal(questions.reduce((sum,q)=>sum+q.points,0),100)
+  assert.ok(questions.every(q=>!('assessmentReference' in q)))
+  assert.ok(stored.questions.every(q=>q.assessmentReference.status==='approved'))
   assert.equal(stored.storageStatus,'saved');assert.equal(stored.status,'submitted')
-  assert.equal(stored.answers['FT-07'].drawingRef,'模型截图图1 / Model screenshot 1')
-  assert.equal(stored.answers['FT-09'].drawingRef,'模型截图图5 / Model screenshot 5')
-  assert.equal(stored.answers['FT-10'].drawingRef,'模型截图图10 / Model screenshot 10')
+  for(const id of ['FT-07','FT-09','FT-10'])assert.equal(stored.answers[id].drawingRef,questions.find(q=>q.id===id).asset.views[0].drawingRef)
   assert.deepEqual((await api(`/api/attempts/${id}/submit`,'POST',{drafts:{}})).data,submitted.data)
   assert.deepEqual(JSON.parse(readFileSync(join(attemptDir,id+'.json'),'utf8')),stored)
   await stop();await start();assert.deepEqual((await api(`/api/attempts/${id}`)).data,submitted.data)
   const incomplete=await api('/api/attempts','POST',{name:'Incomplete candidate',code:'NJNCC'})
-  const result=await api(`/api/attempts/${incomplete.data.id}/submit`,'POST',{drafts:{'FT-01':{response:'Only one response'}}})
+  for(const [i,q] of incomplete.data.questions.slice(0,-1).entries()) await api(`/api/attempts/${incomplete.data.id}/next`,'POST',{questionId:q.id,...(i===0?{answer:{response:'Only one response'}}:{})})
+  const result=await api(`/api/attempts/${incomplete.data.id}/submit`,'POST',{drafts:{}})
   assert.equal(result.status,200);assert.equal(result.data.storageStatus,'saved');assert.equal(Object.keys(result.data.answers).length,1)
   assert.match(result.data.practicalDetails[0].summary,/Unanswered/)
   assert.equal(externalCalls,0)

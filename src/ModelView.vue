@@ -7,6 +7,11 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 
 const props = defineProps({ asset: { type: Object, required: true }, backgroundAsset: Object, targetPipelineId: String, module: String, focusedId: String, targets: { type: Array, default: () => [] }, choices: { type: Object, default: () => ({}) }, selected: { type: Array, default: () => [] } })
 const emit = defineEmits(['pick'])
+defineExpose({ snapshot() {
+  if (loading.value || error.value || !renderer || !modelRoot) return null
+  fit(modelRoot); controls.update(); renderer.render(scene, camera)
+  return renderer.domElement.toDataURL('image/png')
+}, snapshotFailed: () => error.value })
 const host = ref(null)
 const error = ref(false)
 const loading = ref(true)

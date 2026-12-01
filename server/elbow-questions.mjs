@@ -3,7 +3,7 @@
 // Verified against the manufacturer catalogue, PDF page 1:
 // https://www.uspeinc.com/data/CATALOGUE%20OF%20FITTINGS.pdf
 // Cross-check: Rhinofitt catalogue p.14 (use NPS for matching; its 40in DN label is a typo).
-const dimensions = [
+export const dimensions = [
   [25, 1, 38, 22], [32, 1.25, 48, 25], [40, 1.5, 57, 29],
   [50, 2, 76, 35], [65, 2.5, 95, 44], [80, 3, 114, 51],
   [100, 4, 152, 64], [125, 5, 190, 79], [150, 6, 229, 95],
@@ -16,6 +16,20 @@ const catalogue = {
   title: '钢制管件目录 / Steel fittings catalogue · PDF p.1',
   url: 'https://www.uspeinc.com/data/CATALOGUE%20OF%20FITTINGS.pdf',
   note: '长半径弯头公制中心至端面尺寸：90°用A列、45°用B列；按DN/NPS对应查表，不用1.5×DN代替。 / Metric LR centre-to-end dimensions: column A for 90°, B for 45°; match DN/NPS rather than applying 1.5 × DN.',
+}
+
+export function randomElbowQuestion(choose) {
+  const variants = dimensions.filter(([dn]) => [100,150,200,250,300,350,400].includes(dn))
+  const [dn,nps,height90,height45] = variants[choose(0,variants.length)]
+  return {
+    ...examinerElbowQuestion(), version: 2, dn, nps, referenceVariant: `DN${dn}`,
+    stem: {
+      zh: `DN${dn}（${nps}寸）的90度长半径弯头和45度长半径弯头，高度分别是多少mm？`,
+      en: `For DN${dn} (NPS ${nps}), what are the respective heights in mm of the 90° and 45° long-radius elbows?`,
+    },
+    fields: examinerElbowQuestion().fields.filter(f => f.key !== 'dn'),
+    answer: {height90,height45}, tolerances: {height90:0,height45:0},
+  }
 }
 export function elbowQuestions() {
   return dimensions.flatMap(([dn,nps,a,b]) => [45, 90].map(angle => {

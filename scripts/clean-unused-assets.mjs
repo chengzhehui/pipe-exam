@@ -3,7 +3,7 @@ import { dirname,isAbsolute,join,relative,resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { appRoot } from './runtime.mjs'
 
-const activeBanks=['scenario-questions.json','support-atlas.json','iso-material-atlas.json','plan-layout-atlas.json','pid-atlas.json','hatched-iso-atlas.json','model-screenshot-atlas.json']
+const activeBanks=['scenario-questions.json','support-atlas.json','iso-material-atlas.json','plan-layout-atlas.json','pid-atlas.json','hatched-iso-atlas.json','model-screenshot-atlas.json','rivet-exam-assets.json']
 const obsolete=[
   'data/advanced-theory.json','data/drawing-questions.json','data/iso-source-audit.json','data/practical-questions.json',
   'data/管工考试理论题基础库_氚云全量.xlsx',

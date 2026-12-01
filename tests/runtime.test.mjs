@@ -14,9 +14,9 @@ test('Mac/Windows startup uses portable paths, optional configuration and defaul
   for(const version of ['20.19.0','22.12.0','24.11.1'])assert.ok(supportedNode(version))
   for(const version of ['18.20.0','20.18.0','21.7.0','22.11.0'])assert.equal(supportedNode(version),false)
   const root=mkdtempSync(join(tmpdir(),'pipe runtime 空格 '))
-  assert.deepEqual(apiNodeArgs({root}),[join(root,'server/index.mjs')])
+  assert.deepEqual(apiNodeArgs({root,env:{}}),[join(root,'server/index.mjs')])
   writeFileSync(join(root,'.env.local'),'EXAM_ADMIN_PASSWORD=fixture\n')
-  assert.deepEqual(apiNodeArgs({root}),[`--env-file=${join(root,'.env.local')}`,join(root,'server/index.mjs')])
+  assert.deepEqual(apiNodeArgs({root,env:{}}),[`--env-file=${join(root,'.env.local')}`,join(root,'server/index.mjs')])
   assert.deepEqual(lanUrls({loop:[{family:'IPv4',address:'127.0.0.1',internal:true}],lan:[{family:'IPv4',address:'192.168.1.30',internal:false},{family:'IPv6',address:'::1',internal:false}]}),['http://192.168.1.30:8117/'])
 })
 test('Python preparation prefers python3 on macOS, supports PYTHON paths and never retries a failed script',()=>{
@@ -31,7 +31,7 @@ test('Python preparation prefers python3 on macOS, supports PYTHON paths and nev
 test('asset cleanup keeps current/shared files and codes; history removal needs an explicit flag',()=>{
   const root=mkdtempSync(join(tmpdir(),'pipe-cleanup-'))
   for(const dir of ['data/runtime/access','data/runtime/attempts','public'])mkdirSync(join(root,dir),{recursive:true})
-  for(const bank of ['scenario-questions','support-atlas','iso-material-atlas','plan-layout-atlas','pid-atlas','hatched-iso-atlas','model-screenshot-atlas'])writeFileSync(join(root,`data/${bank}.json`),JSON.stringify({asset:{url:'/current.webp?v=2#part'}}))
+  for(const bank of ['scenario-questions','support-atlas','iso-material-atlas','plan-layout-atlas','pid-atlas','hatched-iso-atlas','model-screenshot-atlas','rivet-exam-assets'])writeFileSync(join(root,`data/${bank}.json`),JSON.stringify({asset:{url:'/current.webp?v=2#part'}}))
   writeFileSync(join(root,'public/current.webp'),'active');writeFileSync(join(root,'public/retired.svg'),'retired')
   writeFileSync(join(root,'data/runtime/attempts/old.json'),JSON.stringify({id:'old',questions:[{asset:{url:'/retired.svg'}}]}))
   writeFileSync(join(root,'data/runtime/access/codes.json'),'keep-codes')
