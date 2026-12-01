@@ -3,29 +3,36 @@ import { join, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { homedir } from 'node:os'
 import { chromium } from 'playwright-core'
-import { PDFDocument } from 'pdf-lib'
+import { PDFDocument, degrees } from 'pdf-lib'
 import { AccessError } from './access.mjs'
+import { paperFigures } from '../src/paperFigures.js'
 
 let exporting = false
 const publicRoot = fileURLToPath(new URL('../public', import.meta.url))
 
 export function drawingSheets(paper) {
-  return paper.questions.flatMap((question, index) => (question.asset.views || []).filter(view => view.pdfUrl).map(view => {
+  return paperFigures(paper).figures.filter(figure => figure.kind === 'pdf').map(figure => {
+    const view = figure.view
     const url = new URL(view.pdfUrl, 'http://exam.local')
     const path = resolve(publicRoot, '.' + decodeURIComponent(url.pathname))
     const page = Number(new URLSearchParams(url.hash.slice(1)).get('page') || 1)
     if (url.origin !== 'http://exam.local' || !path.startsWith(publicRoot + sep) || !path.endsWith('.pdf') || !Number.isSafeInteger(page) || page < 1) throw new Error('Invalid paper drawing reference')
-    return { questionNumber: index + 1, path, page }
-  }))
+    return { number: figure.number, questionNumber: figure.questionNumbers[0], path, page }
+  })
 }
 
-export async function appendDrawingSheets(merged, paper, code) {
-  for (const sheet of drawingSheets(paper)) {
+export async function appendDrawingSheets(merged, paper, code, { number, stamp } = {}) {
+  for (const sheet of drawingSheets(paper).filter(sheet => number === undefined || sheet.number === number)) {
     const original = await PDFDocument.load(readFileSync(sheet.path))
     if (sheet.page > original.getPageCount()) throw new Error('Drawing page does not exist')
     const [page] = await merged.copyPages(original, [sheet.page - 1])
-    // Retain vector artwork, original page size and rotation; label the reference in the outer bottom margin.
-    page.drawText(`${code} | Q${sheet.questionNumber} | Drawing reference`, { x: 8, y: 4, size: 7 })
+    // Match the question's figure number while retaining the original vector artwork and page size.
+    if (stamp) {
+      const image = await merged.embedPng(stamp), width = 130, height = 22
+      const size = page.getSize(), rotation = ((page.getRotation().angle % 360) + 360) % 360
+      const position = rotation === 90 ? {x:height+8,y:8} : rotation === 180 ? {x:width+8,y:height+8} : rotation === 270 ? {x:size.width-height-8,y:size.height-8} : {x:8,y:size.height-height-8}
+      page.drawImage(image,{...position,width,height,rotate:degrees(rotation)})
+    } else page.drawText(`Figure ${sheet.number}`, { x: 8, y: 4, size: 10 })
     merged.addPage(page)
   }
 }
@@ -74,12 +81,32 @@ export async function exportPapersPdf(papers, { port, cookie, signal }) {
         const state = await page.locator('[data-paper-state]').getAttribute('data-paper-state')
         if (state !== 'ready') throw new Error('Paper images or models could not be rendered')
         await page.waitForFunction(() => [...document.images].every(image => image.complete && image.naturalWidth > 0), { timeout: 15000 })
-        const bytes = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
+        const pdfOptions = { format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
           headerTemplate: '<span></span>', footerTemplate: `<div style="font-size:9px;width:100%;text-align:center;color:#64748b">${assignment.code} · <span class="pageNumber"></span> / <span class="totalPages"></span></div>`,
-          margin: { top: '12mm', right: '12mm', bottom: '15mm', left: '12mm' } })
+          margin: { top: '12mm', right: '12mm', bottom: '15mm', left: '12mm' } }
+        const textStyle = await page.addStyleTag({content:'@media print{.paper-attachment{display:none!important}}'})
+        const bytes = await page.pdf(pdfOptions)
+        await textStyle.evaluate(element=>element.remove())
         const document = await PDFDocument.load(bytes)
-        for (const copied of await merged.copyPages(document, document.getPageIndices())) merged.addPage(copied)
-        await appendDrawingSheets(merged, paper, assignment.code)
+        const { figures } = paperFigures(paper)
+        for (const copied of await merged.copyPages(document,document.getPageIndices())) merged.addPage(copied)
+        for (const figure of figures) {
+          if (figure.kind === 'pdf') {
+            const stamp = await page.evaluate(number => {
+              const canvas=document.createElement('canvas');canvas.width=390;canvas.height=66
+              const ctx=canvas.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,390,66);ctx.fillStyle='#17232b';ctx.font='bold 32px Arial,"Microsoft YaHei","PingFang SC",sans-serif';ctx.fillText(`图${number} / Figure ${number}`,12,44)
+              return canvas.toDataURL('image/png').split(',')[1]
+            },figure.number)
+            await appendDrawingSheets(merged,paper,assignment.code,{number:figure.number,stamp:Buffer.from(stamp,'base64')})
+          } else {
+            const attachmentStyle = await page.addStyleTag({content:`@media print{.paper-text,.paper-attachment{display:none!important}.paper-attachment[data-figure="${figure.number}"]{display:flex!important;break-before:auto!important}}`})
+            const attachmentDocument = await PDFDocument.load(await page.pdf(pdfOptions))
+            await attachmentStyle.evaluate(element=>element.remove())
+            if(attachmentDocument.getPageCount()!==1) throw new Error('A figure did not fit its attachment page')
+            const [attachment] = await merged.copyPages(attachmentDocument,[0])
+            merged.addPage(attachment)
+          }
+        }
       } finally { await page.close() }
     }
     return Buffer.from(await merged.save())
