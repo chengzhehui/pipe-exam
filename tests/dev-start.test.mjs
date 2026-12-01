@@ -47,6 +47,8 @@ test('dev runner serves LAN pages and API proxy, saves locally and releases both
     assert.match(await (await fetch(base)).text(),/src\/main.js/)
     for(const route of ['/pipe-exam','/pipe-exam/','/rivet-exam','/rivet-exam/'])assert.match(await (await fetch(base+route)).text(),/src\/main.js/)
     assert.equal((await (await fetch(base+'/api/health')).json()).resultStorage,'local')
+    const keyResponse=await fetch(base+'/.exam-sync.key')
+    assert.ok(keyResponse.status===403 || keyResponse.status===404,'sync decryption keys must never be served by Vite')
     const lan=lanUrls(undefined,web)[0]
     if(lan)assert.equal((await fetch(lan+'api/health')).status,200)
     const origin=lan?new URL(lan).origin:base
