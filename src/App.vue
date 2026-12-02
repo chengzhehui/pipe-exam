@@ -61,6 +61,7 @@ async function tickTiming() {
     if (phase.value === 'exam' && attempt.value?.id === id) {
       // Preserve locally edited responses during ordinary countdown polling.
       if (latest.status !== 'in_progress' || latest.timing.index !== attempt.value.timing.index) applyTimedAttempt(latest)
+      else if (latest.timing.deadline !== attempt.value.timing.deadline) attempt.value.timing = latest.timing
     }
   } catch (error) { if (timeLocked.value) setError(error) }
   finally { timingSync = false }
@@ -269,7 +270,7 @@ onBeforeUnmount(() => { window.removeEventListener('hashchange', hashChanged); a
         <p class="eyebrow">{{ examProfile.zh }} / {{ examProfile.en }}</p>
         <h1>{{ examProfile.zh }}<br /><span>{{ examProfile.en }}</span></h1>
         <p class="lead"><template v-if="examProfile.id === 'pipe'">基础问答 8 题 · 弯头问答 1 题 · 现场识图 5 题<br />预制思路 1 题 · 排产思路 1 题<br /><span>8 foundation responses · 1 elbow response · 5 on-site drawings<br />1 prefabrication · 1 installation planning</span><br>图片题每场随机抽图，弯头规格及材料序号由系统抽取。<br><span>Images, elbow size and material item numbers are randomly selected.</span></template><template v-else>结构与储罐理论 10 题 · 实操识图 3 题<br><span>10 structural steel & tank theory questions · 3 practical drawing tasks</span></template><br>满分100分，按正式参考答案自动评分并上传成绩。<br><span>100 points in total; responses are graded against approved references and results are uploaded after submission.</span><br />所有题记录作答，保存在本系统，供考官人工评阅。<br /><span>All responses are saved locally for examiner review.</span></p>
-        <p class="timing-rules">{{ examProfile.id === 'pipe' ? '理论题每题60秒，识图与计算每题90秒，预制与排产每题120秒。' : '前10题每题60秒，后3题每题90秒。' }}<br>{{ examProfile.id === 'pipe' ? 'Theory: 60s; drawings/calculations: 90s; prefabrication/planning: 120s per question.' : 'First 10: 60s; last 3: 90s per question.' }}<br>只能顺序作答，进入下一题后不可返回。超时自动切题，最后一题超时自动交卷。<br>Answer in order with no return. Timeouts advance automatically; the final timeout submits the exam.</p>
+        <p class="timing-rules">{{ examProfile.id === 'pipe' ? '理论题每题120秒，识图与计算每题180秒，预制与排产每题240秒。' : '前10题每题120秒，后3题每题180秒。' }}<br>{{ examProfile.id === 'pipe' ? 'Theory: 120s; drawings/calculations: 180s; prefabrication/planning: 240s per question.' : 'First 10: 120s; last 3: 180s per question.' }}<br>只能顺序作答，进入下一题后不可返回。超时自动切题，最后一题超时自动交卷。<br>Answer in order with no return. Timeouts advance automatically; the final timeout submits the exam.</p>
         <label class="field-label" for="candidate-name">考生姓名 <span>/ Candidate name</span></label>
         <input id="candidate-name" v-model="name" class="name-input" type="text" maxlength="80" autocomplete="name" placeholder="请输入姓名 / Enter your name" @keyup.enter="begin" />
         <label class="field-label code-label" for="exam-code">考试验证码 <span>/ Exam access code</span></label>

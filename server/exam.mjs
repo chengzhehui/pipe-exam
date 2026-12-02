@@ -11,7 +11,7 @@ import { sampleMaterialItems } from './material-sampling.mjs'
 import { attachAssessmentReference,promoteApprovedReference } from './assessment-reference.mjs'
 import { readAttempt as read,writeAttempt as save } from './attempt-store.mjs'
 import { initializeProcessing,submissionWorker } from './submission-worker.mjs'
-import { startTiming, expireQuestions, nextTimedQuestion } from './exam-timing.mjs'
+import { startTiming, expireQuestions, nextTimedQuestion, upgradeTiming } from './exam-timing.mjs'
 import { attemptIds } from './attempt-store.mjs'
 
 function publicQuestion({ answer, explanation, sources, tolerances, assessmentReference, ...question }) { return question }
@@ -127,7 +127,8 @@ function finishAttempt(attempt) {
 
 function refreshTimedAttempt(id) {
   const attempt = read(id)
-  if (attempt && expireQuestions(attempt)) {
+  const upgraded = attempt && upgradeTiming(attempt)
+  if (attempt && (expireQuestions(attempt) || upgraded)) {
     if (attempt.timing.index >= attempt.questions.length) { finishAttempt(attempt); return read(id) }
     else save(attempt)
   }
