@@ -3,17 +3,17 @@ export { questionSeconds }
 
 export function startTiming(attempt, now = Date.now()) {
   const limits = attempt.questions.map((q, i) => questionSeconds(q, attempt.examType, i))
-  return { version: 2, index: 0, limits, deadline: now + limits[0] * 1000, history: [] }
+  return { version: 3, index: 0, limits, deadline: now + limits[0] * 1000, history: [] }
 }
 
 // Keep elapsed time and completed questions when applying the longer limits to an active exam.
 export function upgradeTiming(attempt) {
   const timing = attempt.timing
-  if (attempt.status !== 'in_progress' || timing?.version !== 1) return false
+  if (attempt.status !== 'in_progress' || ![1,2].includes(timing?.version)) return false
   const limits = attempt.questions.map((q,i) => questionSeconds(q,attempt.examType,i))
   if (timing.index < limits.length && Number.isFinite(timing.deadline)) timing.deadline += (limits[timing.index] - timing.limits[timing.index]) * 1000
   timing.limits = limits
-  timing.version = 2
+  timing.version = 3
   return true
 }
 

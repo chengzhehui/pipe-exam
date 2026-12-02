@@ -8,28 +8,38 @@ import { startTiming, expireQuestions, upgradeTiming } from '../server/exam-timi
 test('deadlines retain elapsed time offline and advance at the exact boundary', () => {
   const a = { status: 'in_progress', examType: 'pipe', questions: [{ id: 'a', module: 'theory' }, { id: 'b', module: 'drawing' }, { id: 'c', module: 'prefab' }] }
   a.timing = startTiming(a, 1000)
-  assert.deepEqual(a.timing.limits, [120,180,240])
-  assert.equal(expireQuestions(a, 120999), false)
-  assert.equal(expireQuestions(a, 121000), true)
+  assert.deepEqual(a.timing.limits, [180,240,300])
+  assert.equal(expireQuestions(a, 180999), false)
+  assert.equal(expireQuestions(a, 181000), true)
   assert.equal(a.timing.index, 1)
-  assert.equal(a.timing.deadline, 301000)
+  assert.equal(a.timing.deadline, 421000)
   const restored = JSON.parse(JSON.stringify(a))
-  expireQuestions(restored, 541000)
+  expireQuestions(restored, 721000)
   assert.equal(restored.timing.index, 3)
   assert.equal(restored.timing.history.length, 3)
   assert.equal(restored.timing.deadline, null)
 })
 
-test('active old exams receive doubled limits once, retaining elapsed time, answers and completed history', () => {
+test('active old exams receive current limits once, retaining elapsed time, answers and completed history', () => {
   const a={status:'in_progress',examType:'pipe',questions:[{id:'a',module:'theory'},{id:'b',module:'drawing'},{id:'c',module:'prefab'}],answers:{a:{response:'Existing answer'}},timing:{version:1,index:1,limits:[60,90,120],deadline:151000,history:[{questionId:'a',reason:'next',endedAt:'1970-01-01T00:01:01Z'}]}}
   const history=structuredClone(a.timing.history),answers=structuredClone(a.answers)
   assert.equal(upgradeTiming(a),true)
-  assert.deepEqual(a.timing.limits,[120,180,240])
-  assert.equal(a.timing.deadline,241000)
+  assert.deepEqual(a.timing.limits,[180,240,300])
+  assert.equal(a.timing.deadline,301000)
   assert.deepEqual(a.timing.history,history);assert.deepEqual(a.answers,answers)
-  assert.equal(upgradeTiming(a),false);assert.equal(a.timing.deadline,241000)
+  assert.equal(upgradeTiming(a),false);assert.equal(a.timing.deadline,301000)
   a.status='submitted';a.timing.version=1
   assert.equal(upgradeTiming(a),false)
+})
+
+test('version two exams gain sixty seconds on their current question without resetting elapsed time',()=>{
+  const a={status:'in_progress',examType:'rivet',questions:[{id:'a',module:'theory'}],timing:{version:2,index:0,limits:[120],deadline:121000,history:[]}}
+  assert.equal(upgradeTiming(a),true)
+  assert.equal(a.timing.version,3)
+  assert.deepEqual(a.timing.limits,[180])
+  assert.equal(a.timing.deadline,181000)
+  assert.equal(upgradeTiming(a),false)
+  assert.equal(a.timing.deadline,181000)
 })
 
 test('server enforces ordered answers, persists deadlines, rejects late edits and submits without a browser', async () => {
@@ -40,8 +50,8 @@ test('server enforces ordered answers, persists deadlines, rejects late edits an
   const { readAttempt, writeAttempt } = await import('../server/attempt-store.mjs')
   const { startServer } = await import('../server/index.mjs')
   const pipe = createAttempt('Timed pipe', 'pipe'), rivet = createAttempt('Timed rivet', 'rivet')
-  assert.deepEqual(pipe.timing.limits, [120,120,120,120,120,180,180,120,120,120,180,180,180,240,240,180])
-  assert.deepEqual(rivet.timing.limits, [...Array(10).fill(120),180,180,180])
+  assert.deepEqual(pipe.timing.limits, [180,180,180,180,180,240,240,180,180,180,240,240,240,300,300,240])
+  assert.deepEqual(rivet.timing.limits, [...Array(10).fill(180),240,240,240])
   const id = pipe.id, first = pipe.questions[0].id, second = pipe.questions[1].id
   assert.throws(() => saveAnswer(id, second, { response: 'future edit' }, true), /locked/)
   await assert.rejects(submitAttempt(id, {}), /in order/)
